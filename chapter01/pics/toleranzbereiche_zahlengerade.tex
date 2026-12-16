@@ -1,0 +1,58 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+% Toleranzbereiche nach ISO 216 als Intervalle auf der Zahlengeraden
+% Massstab: 1 cm entspricht 60 mm
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.3cm,
+    closed/.style={circle, draw=#1, fill=#1, inner sep=2.2pt},
+    open/.style={circle, draw=#1, fill=my_lightgray, thick, inner sep=2.2pt}
+]
+  % Achse
+  \draw[thick, -{Latex}] (-0.3,0) -- (13.3,0) node[right] {$x$ in mm};
+  \foreach \x/\lbl in {0/0, 2.5/150, 10/600} {
+    \draw[thick] (\x,0.12) -- (\x,-0.12) node[below] {$\lbl$};
+  }
+  % Lage von A5-Breite und A4-Massen
+  \foreach \x/\lbl in {3.5/210, 4.95/297} {
+    \draw[my_darkgray] (\x,0.08) -- (\x,-0.08) node[below, my_darkgray, font=\small] {$\lbl$};
+  }
+
+  % (0, 150]: Toleranz +-1.5 mm
+  \draw[my_darkblue, ultra thick] (0,0.6) -- (2.5,0.6);
+  \node[open=my_darkblue] at (0,0.6) {};
+  \node[closed=my_darkblue] at (2.5,0.6) {};
+  \node[my_darkblue, above] at (1.25,0.65) {$\pm 1.5$ mm};
+
+  % (150, 600]: Toleranz +-2 mm
+  \draw[my_red, ultra thick] (2.5,1.4) -- (10,1.4);
+  \node[open=my_red] at (2.5,1.4) {};
+  \node[closed=my_red] at (10,1.4) {};
+  \node[my_red, above] at (6.25,1.45) {$\pm 2$ mm};
+
+  % (600, unendlich): Toleranz +-3 mm
+  \draw[my_orange, ultra thick, -{Latex}] (10,2.2) -- (13,2.2);
+  \node[open=my_orange] at (10,2.2) {};
+  \node[my_orange, above] at (11.5,2.25) {$\pm 3$ mm};
+\end{tikzpicture}
+\end{document}

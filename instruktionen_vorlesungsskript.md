@@ -182,13 +182,16 @@ Regeln:
 - Unmittelbar nach jeder Definitionsbox folgt die Anwendung auf das
   durchgehende Beispiel mit konkreten Zahlen.
 - Für wichtige Merkregeln oder Zusammenfassungen ebenfalls `:class: note`.
+  Der Titel „Was ist ...?“ bleibt Definitionen vorbehalten. Rechenregeln
+  und Merkregeln bekommen einen schlichten Titel, etwa „Rechengesetze“ oder
+  „Potenzen und Potenzgesetze“.
 - Für Warnungen vor typischen Fehlern (Stolperfallen) wird `:class: danger`
   verwendet, nicht `warning`. Im MyST-Theme haben `attention`, `warning` und
   `caution` dieselbe gelbe Farbe, und Gelb ist für die Lernziele reserviert.
   So gilt durchgehend: Lernziele gelb (`attention`), Definitionen und
   Merkregeln blau (`note`), Stolperfallen rot (`danger`). Grün (`tip`) ist
   für Übungen reserviert.
-- Vertiefungskapitel tragen „(Vertiefung)“ im Titel und direkt unter dem
+- Vertiefungskapitel tragen „(Vertiefung)" im Titel und direkt unter dem
   Titel einen grauen Hinweis mit der eigenen Klasse `advanced` (definiert in
   `my_styling.css`):
 
@@ -220,6 +223,10 @@ Regeln:
   *Aber was passiert, wenn die Determinante gleich Null ist?*
 - Absatzlänge: 3 bis 6 Sätze. Keine Stichpunktlisten im Fließtext, außer
   in den Lernzielen und Definitionsboxen.
+- Dezimalzahlen mit Punkt als Trennzeichen: $1.5$, nicht $1{,}5$. Das gilt
+  auch für Beschriftungen in Abbildungen. Intervallgrenzen werden mit Komma
+  getrennt: $[146.5, 149.5]$.
+- Keine H3-Überschriften. Ein Kapitel besteht nur aus H2-Abschnitten.
 
 ---
 
@@ -411,7 +418,7 @@ Jede Abbildung in der MyST-Quelldatei erhält eine Beschriftung der Form:
 
 ```figure
 Darstellung von [was die Abbildung zeigt].
-(Quelle: eigene Abbildung; Lizenz [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
+(Quelle: eigene Abbildung; Lizenz [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0))
 ```
 
 Den beschreibenden Teil auf einen Satz begrenzen. Keine Informationen

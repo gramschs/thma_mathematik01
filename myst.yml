@@ -17,18 +17,110 @@ project:
   toc:
     - file: intro.md
     - file: toc.md
-#    - title: 1. Zahlen und Gleichungen
-#      children:
-#      - file: chapter01/chapter01_sec01.md   # 1.1 Aussagen und Mengen
-#      - file: chapter01/chapter01_sec02.md   # 1.2 Reelle Zahlen
-#      - file: chapter01/chapter01_ueb01.md   # Übung zu 1.1 und 1.2
-#      - file: chapter01/chapter01_sec03.md
-#      - file: chapter01/chapter01_sec04.md
-#      - file: chapter01/chapter01_ueb02.md
-#      - file: chapter01/chapter01_sec05.md
-#      - file: chapter01/chapter01_sec06.md
-#      - file: chapter01/chapter01_ueb03.md
-#      - file: chapter01/chapter01_ueb04.md   # Übungen zum Selbststudium
+    - title: 1. Zahlen und Gleichungen
+      children:
+      - file: chapter01/chapter01_sec01.md
+      - file: chapter01/chapter01_sec02.md
+      - file: chapter01/chapter01_sec03.md
+      - file: chapter01/chapter01_sec04.md
+      - file: chapter01/chapter01_sec05.md
+      - file: chapter01/chapter01_sec06.md
+    - title: 2. Trigonometrie und Vektoren
+      children:
+      - file: chapter02/chapter02_sec01.md
+      - file: chapter02/chapter02_sec02.md
+      - file: chapter02/chapter02_sec03.md
+      - file: chapter02/chapter02_sec04.md
+      - file: chapter02/chapter02_sec05.md
+      - file: chapter02/chapter02_sec06.md
+    - title: 3. Skalar-, Vektor- und Spatprodukt
+      children:
+      - file: chapter03/chapter03_sec01.md
+      - file: chapter03/chapter03_sec02.md
+      - file: chapter03/chapter03_sec03.md
+      - file: chapter03/chapter03_sec04.md
+      - file: chapter03/chapter03_sec05.md
+      - file: chapter03/chapter03_sec06.md
+    - title: 4. Geraden und Ebenen
+      children:
+      - file: chapter04/chapter04_sec01.md
+      - file: chapter04/chapter04_sec02.md
+      - file: chapter04/chapter04_sec03.md
+      - file: chapter04/chapter04_sec04.md
+      - file: chapter04/chapter04_sec05.md
+      - file: chapter04/chapter04_sec06.md
+    - title: 5. Lineare Gleichungssysteme und Determinanten
+      children:
+      - file: chapter05/chapter05_sec01.md
+      - file: chapter05/chapter05_sec02.md
+      - file: chapter05/chapter05_sec03.md
+      - file: chapter05/chapter05_sec04.md
+      - file: chapter05/chapter05_sec05.md
+      - file: chapter05/chapter05_sec06.md
+    - title: 6. Funktionen
+      children:
+      - file: chapter06/chapter06_sec01.md
+      - file: chapter06/chapter06_sec02.md
+      - file: chapter06/chapter06_sec03.md
+      - file: chapter06/chapter06_sec04.md
+      - file: chapter06/chapter06_sec05.md
+      - file: chapter06/chapter06_sec06.md
+    - title: 7. Rationale und trigonometrische Funktionen
+      children:
+      - file: chapter07/chapter07_sec01.md
+      - file: chapter07/chapter07_sec02.md
+      - file: chapter07/chapter07_sec03.md
+      - file: chapter07/chapter07_sec04.md
+      - file: chapter07/chapter07_sec05.md
+      - file: chapter07/chapter07_sec06.md
+    - title: 8. Exponential-, Logarithmus- und Hyperbelfunktionen
+      children:
+      - file: chapter08/chapter08_sec01.md
+      - file: chapter08/chapter08_sec02.md
+      - file: chapter08/chapter08_sec03.md
+      - file: chapter08/chapter08_sec04.md
+      - file: chapter08/chapter08_sec05.md
+      - file: chapter08/chapter08_sec06.md
+    - title: 9. Komplexe Zahlen
+      children:
+      - file: chapter09/chapter09_sec01.md
+      - file: chapter09/chapter09_sec02.md
+      - file: chapter09/chapter09_sec03.md
+      - file: chapter09/chapter09_sec04.md
+      - file: chapter09/chapter09_sec05.md
+      - file: chapter09/chapter09_sec06.md
+    - title: 10. Folgen, Grenzwerte und Stetigkeit
+      children:
+      - file: chapter10/chapter10_sec01.md
+      - file: chapter10/chapter10_sec02.md
+      - file: chapter10/chapter10_sec03.md
+      - file: chapter10/chapter10_sec04.md
+      - file: chapter10/chapter10_sec05.md
+      - file: chapter10/chapter10_sec06.md
+    - title: 11. Differentialrechnung
+      children:
+      - file: chapter11/chapter11_sec01.md
+      - file: chapter11/chapter11_sec02.md
+      - file: chapter11/chapter11_sec03.md
+      - file: chapter11/chapter11_sec04.md
+      - file: chapter11/chapter11_sec05.md
+      - file: chapter11/chapter11_sec06.md
+    - title: 12. Anwendungen der Differentialrechnung
+      children:
+      - file: chapter12/chapter12_sec01.md
+      - file: chapter12/chapter12_sec02.md
+      - file: chapter12/chapter12_sec03.md
+      - file: chapter12/chapter12_sec04.md
+      - file: chapter12/chapter12_sec05.md
+      - file: chapter12/chapter12_sec06.md
+    - title: 13. Integralrechnung
+      children:
+      - file: chapter13/chapter13_sec01.md
+      - file: chapter13/chapter13_sec02.md
+      - file: chapter13/chapter13_sec03.md
+      - file: chapter13/chapter13_sec04.md
+      - file: chapter13/chapter13_sec05.md
+      - file: chapter13/chapter13_sec06.md
 
 site:
   template: book-theme
