@@ -3,17 +3,15 @@ authors:
   - name: Simone Gramsch
 ---
 
-# 1.5 Quadratische Gleichungen
+# 1.5 Wurzel- und Betragsgleichungen
 
 ## Lernziele
 
 ```{admonition} Lernziele
 :class: attention
-* [ ] Sie können quadratische Gleichungen mit der **quadratischen Ergänzung**
-  und der **abc-Formel** lösen.
-* [ ] Sie können an der **Diskriminante** die Anzahl der reellen Lösungen
-  ablesen.
-* [ ] Sie können Gleichungen mit dem **Satz vom Nullprodukt** lösen.
-* [ ] Sie können Gleichungen wie $x^4 - 5x^2 + 4 = 0$ durch **Substitution**
-  lösen.
+* [ ] Sie können **Wurzelgleichungen** lösen und **Scheinlösungen** mit einer
+  Probe erkennen.
+* [ ] Sie können den **Betrag** $|x - a|$ als Abstand auf der Zahlengeraden
+  deuten.
+* [ ] Sie können **Betragsgleichungen** mit einer **Fallunterscheidung** lösen.
 ```

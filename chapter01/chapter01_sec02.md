@@ -296,9 +296,8 @@ Potenzgesetzen haben wir aus „A0 hat 1 m²“ und „Halbieren erhält die For
 Maße $210$ mm mal $297$ mm hergeleitet. Mit Intervallen haben wir beschrieben,
 wie genau diese Maße sein müssen.
 
-Die Abbildung des A0-Bogens verrät noch mehr: A1, A2, A3 und so weiter füllen
-ihn fast vollständig aus, ihre Flächen bilden die Summe
-$\frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \ldots$ *Wie schreiben wir solche
-langen Summen kurz auf?* Das klärt das Summenzeichen im nächsten Kapitel. Und
-dass $x^2 = -1$ nicht einmal in $\mathbb{R}$ lösbar ist, führt uns in Kapitel
+Für die DIN-A-Maße kamen wir mit Rechen- und Potenzgesetzen aus. *Was tun
+wir, wenn eine Summe quadriert wird oder eine Variable im Nenner steht?* Dafür
+brauchen wir binomische Formeln, Ausklammern und Bruchterme, die Werkzeuge des
+nächsten Kapitels. Und dass $x^2 = -1$ nicht einmal in $\mathbb{R}$ lösbar ist, führt uns in Kapitel
 9.1 zu einem noch größeren Zahlenbereich.

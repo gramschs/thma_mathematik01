@@ -12,5 +12,6 @@ authors:
 * [ ] Sie können die Fläche unter einem Graphen mit **Untersumme** und
   **Obersumme** annähern.
 * [ ] Sie können eine **Riemann-Summe** mit dem Summenzeichen schreiben.
-* [ ] Sie können eine einfache Fläche als Grenzwert einer Summe berechnen.
+* [ ] Sie können eine einfache Fläche mit den **Summenformeln** für $\sum k$
+  und $\sum k^2$ als Grenzwert einer Summe berechnen.
 ```

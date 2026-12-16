@@ -3,15 +3,17 @@ authors:
   - name: Simone Gramsch
 ---
 
-# 1.4 Binomischer Lehrsatz
+# 1.4 Quadratische Gleichungen
 
 ## Lernziele
 
 ```{admonition} Lernziele
 :class: attention
-* [ ] Sie können mit den **binomischen Formeln** ausmultiplizieren und
-  faktorisieren.
-* [ ] Sie können **Binomialkoeffizienten** berechnen und im **Pascalschen
-  Dreieck** ablesen.
-* [ ] Sie können $(a + b)^n$ mit dem **binomischen Lehrsatz** ausmultiplizieren.
+* [ ] Sie können quadratische Gleichungen mit der **quadratischen Ergänzung**
+  und der **abc-Formel** lösen.
+* [ ] Sie können an der **Diskriminante** die Anzahl der reellen Lösungen
+  ablesen.
+* [ ] Sie können Gleichungen mit dem **Satz vom Nullprodukt** lösen.
+* [ ] Sie können Gleichungen wie $x^4 - 5x^2 + 4 = 0$ durch **Substitution**
+  lösen.
 ```

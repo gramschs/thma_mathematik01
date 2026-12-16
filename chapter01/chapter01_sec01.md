@@ -131,7 +131,7 @@ ein **Gegenbeispiel**.
 Aus $A \Rightarrow B$ folgt nicht $B \Rightarrow A$. Eine Implikation
 widerlegen wir mit einem einzigen Gegenbeispiel. Um sie zu beweisen, reichen
 Beispiele nie aus: Wir müssen begründen, warum sie in allen Fällen gilt. Beim
-Quadrieren von Gleichungen wird uns das in Kapitel 1.6 wieder begegnen.
+Quadrieren von Gleichungen wird uns das in Kapitel 1.5 wieder begegnen.
 ```
 
 Manchmal gilt eine Implikation in beide Richtungen. *Welche Punkte der Platte
