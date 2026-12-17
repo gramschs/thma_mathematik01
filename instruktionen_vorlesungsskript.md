@@ -285,6 +285,17 @@ Regeln:
   gequetscht aussieht (Bruchterme mit Summen in Zähler oder Nenner, Ketten
   von Brüchen, Proben mit mehreren Brüchen), wird abgesetzt. Einfache Brüche
   wie $\frac{1}{4}$ dürfen im Text stehen.
+- Lösungswege von Gleichungen stehen in `align*`, eine Gleichung pro Zeile,
+  mit `\Rightarrow\quad &` am Zeilenanfang und der Begründung des nächsten
+  Schritts rechts: `&& \mid -3`, `&& \mid :a, \text{ erlaubt wegen } a \neq 0`,
+  `&& \mid \text{Wurzel ziehen, beide Vorzeichen}`. Jeder Schritt wird
+  begründet, bei Bedarf mit dem Hinweis, warum er erlaubt ist.
+  Fallunterscheidungen mit `\;\text{ oder }\;` in derselben Zeile. Danach
+  folgt immer die Probe.
+- Das Gleichheitszeichen verbindet nur Terme (Termumformung), der Pfeil nur
+  Gleichungen. Im Text unterscheiden wir Termumformungen von
+  Äquivalenzumformungen; Schritte, die keine Äquivalenzumformungen sind (etwa
+  Quadrieren), werden in der Begründung als solche benannt.
 - Vektoren: `\vec{v}`, Matrizen: `\mathbf{A}`.
 - Mengen: `\mathbb{R}^n`.
 - Kein `$$...$$` für abgesetzte Formeln.

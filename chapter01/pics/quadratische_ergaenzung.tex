@@ -1,0 +1,58 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+% Quadratische Ergaenzung: x^2 + 6x als Quadrat x^2 plus zwei Rechtecke 3x,
+% das fehlende Eckquadrat 3^2 = 9 gestrichelt
+% x = 4 cm, 3 = 1.8 cm
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.8cm,
+    dim/.style={my_darkgray, {Latex[length=2mm]}-{Latex[length=2mm]}}
+]
+  % Vorhandene Teilflaechen: Quadrat hellblau, Rechtecke gelb
+  \fill[my_lightblue] (0,1.8) rectangle (4,5.8);
+  \fill[my_yellow] (4,1.8) rectangle (5.8,5.8);
+  \fill[my_yellow] (0,0) rectangle (4,1.8);
+
+  % Umrisse der vorhandenen Flaechen
+  \draw[my_darkblue, ultra thick] (0,0) -- (4,0) -- (4,1.8) -- (5.8,1.8)
+    -- (5.8,5.8) -- (0,5.8) -- cycle;
+  \draw[my_darkblue, thick] (4,1.8) -- (4,5.8);
+  \draw[my_darkblue, thick] (0,1.8) -- (4,1.8);
+
+  % Fehlendes Eckquadrat
+  \draw[my_red, thick, dashed] (4,0) rectangle (5.8,1.8);
+
+  % Flaechenbeschriftungen
+  \node[my_darkblue] at (2,3.8) {\Large $x^2$};
+  \node[my_darkblue] at (4.9,3.8) {\Large $3x$};
+  \node[my_darkblue] at (2,0.9) {\Large $3x$};
+  \node[my_red] at (4.9,0.9) {\Large $9$};
+
+  % Masslinien oben
+  \draw[dim] (0,6.2) -- node[above] {$x$} (4,6.2);
+  \draw[dim] (4,6.2) -- node[above] {$3$} (5.8,6.2);
+  % Masslinien links
+  \draw[dim] (-0.4,1.8) -- node[left] {$x$} (-0.4,5.8);
+  \draw[dim] (-0.4,0) -- node[left] {$3$} (-0.4,1.8);
+\end{tikzpicture}
+\end{document}
