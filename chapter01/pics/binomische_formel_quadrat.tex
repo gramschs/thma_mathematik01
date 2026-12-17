@@ -1,0 +1,54 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+% Erste binomische Formel als Flaechenzerlegung eines Quadrats mit Seite x+y
+% x = 4 cm, y = 1.6 cm
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.8cm,
+    dim/.style={my_darkgray, {Latex[length=2mm]}-{Latex[length=2mm]}}
+]
+  % Teilflaechen: Quadrate hellblau, gemischte Rechtecke gelb
+  \fill[my_lightblue] (0,1.6) rectangle (4,5.6);
+  \fill[my_lightblue] (4,0) rectangle (5.6,1.6);
+  \fill[my_yellow] (4,1.6) rectangle (5.6,5.6);
+  \fill[my_yellow] (0,0) rectangle (4,1.6);
+
+  % Umriss und Trennlinien
+  \draw[my_darkblue, thick] (4,0) -- (4,5.6);
+  \draw[my_darkblue, thick] (0,1.6) -- (5.6,1.6);
+  \draw[my_darkblue, ultra thick] (0,0) rectangle (5.6,5.6);
+
+  % Flaechenbeschriftungen
+  \node[my_darkblue] at (2,3.6) {\Large $x^2$};
+  \node[my_darkblue] at (4.8,3.6) {\Large $xy$};
+  \node[my_darkblue] at (2,0.8) {\Large $xy$};
+  \node[my_darkblue] at (4.8,0.8) {\Large $y^2$};
+
+  % Masslinien oben
+  \draw[dim] (0,6.0) -- node[above] {$x$} (4,6.0);
+  \draw[dim] (4,6.0) -- node[above] {$y$} (5.6,6.0);
+  % Masslinien links
+  \draw[dim] (-0.4,1.6) -- node[left] {$x$} (-0.4,5.6);
+  \draw[dim] (-0.4,0) -- node[left] {$y$} (-0.4,1.6);
+\end{tikzpicture}
+\end{document}

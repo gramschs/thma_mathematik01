@@ -61,8 +61,8 @@ Definitionsbox, siehe Prinzip "Erst Beispiel, dann abstrakt"]
 
 ## Zusammenfassung und Ausblick
 
-Kurzer Rückblick (2-4 Sätze). Vorschau auf das nächste Kapitel.
-Konkreter Vorwärtsverweis auf ein späteres Thema im Kurs.
+Kurzer Rückblick (2-4 Sätze). Höchstens ein Vorwärtsverweis, in der
+Regel eine Vorschau auf das nächste Kapitel.
 ```
 
 ## Prinzip: Erst Beispiel, dann abstrakt
@@ -232,20 +232,19 @@ Regeln:
 
 ## Rückverweise und Vorwärtsverweise
 
-Jedes Kapitel soll enthalten:
+Verweise auf andere Kapitel lenken ab. Wir setzen deshalb möglichst wenige
+und nur an festen Stellen:
 
-- Mindestens einen **Rückverweis** auf ein Konzept aus einem früheren
-  Kapitel. Dieser zeigt den Studierenden, dass das Skript einen kohärenten
-  Faden hat.
-- Mindestens einen **Vorwärtsverweis** auf ein späteres Thema. Vorwärtsverweise
-  sollen konkret genug sein, um echte Neugier zu wecken, aber vage genug, um
-  nicht die Antwort vorwegzunehmen.
+- Einen **Rückverweis** in der Einleitung, der an das vorherige Kapitel
+  anknüpft.
+- Höchstens einen **Vorwärtsverweis** in der Zusammenfassung, in der Regel
+  auf das nächste Kapitel. Er soll konkret genug sein, um echte Neugier zu
+  wecken, aber vage genug, um nicht die Antwort vorwegzunehmen.
 
-Gute Stellen für Vorwärtsverweise:
-
-- Im Fließtext, wo ein Zusammenhang angedeutet wird: "Den Grund dafür werden
-  wir verstehen, wenn wir im Kapitel über Eigenwerte ..."
-- In der Zusammenfassung, als expliziter Ausblick.
+In den inhaltlichen Abschnitten stehen keine Verweise wie „wie in Kapitel
+1.1“ oder „das nutzen wir in Kapitel 1.4“. Verweise innerhalb desselben
+Kapitels („im ersten Abschnitt“) sind erlaubt, denn sie tragen den roten
+Faden.
 
 Schlechte Vorwärtsverweise:
 
@@ -269,10 +268,11 @@ Regeln:
   entsprechende Konzept eingeführt wurde. Nicht alle Videos am Ende der
   Kapitels sammeln.
 - Videos sind eine Vertiefung, kein Ersatz für den Fließtext.
-- Bevorzugte Kanäle: **MathePeter**, **Mathematische Methoden**,
-  **3Blue1Brown**.
-- Video-URLs sind Platzhalter, sofern keine konkreten Links bekannt sind.
-- Pro Kapitel 1 bis 2 Videos.
+- Es werden nur Videos eingebunden, die schon in einem früheren Skript
+  standen (etwa im Frankfurter Skript `frankfurt_uas_mathe01`) und damit
+  geprüft sind. Keine Platzhalter und keine neu gesuchten Videos.
+- Gibt es kein passendes geprüftes Video, bekommt das Kapitel keines.
+- Pro Kapitel höchstens 2 Videos.
 
 ---
 
@@ -281,7 +281,10 @@ Regeln:
 - Abgesetzte Formeln: `\begin{equation*} ... \end{equation*}` (keine
   Nummerierung).
 - Mehrzeilige Rechnungen: `\begin{align*} ... \end{align*}`.
-- Inline-Formeln: `$...$`.
+- Inline-Formeln: `$...$`, aber nur für kurze Terme. Was im Fließtext
+  gequetscht aussieht (Bruchterme mit Summen in Zähler oder Nenner, Ketten
+  von Brüchen, Proben mit mehreren Brüchen), wird abgesetzt. Einfache Brüche
+  wie $\frac{1}{4}$ dürfen im Text stehen.
 - Vektoren: `\vec{v}`, Matrizen: `\mathbf{A}`.
 - Mengen: `\mathbb{R}^n`.
 - Kein `$$...$$` für abgesetzte Formeln.
@@ -451,9 +454,8 @@ Vor dem Ausgeben eines Kapitels prüfen:
 - [ ] Mindestens eine rhetorische Frage im Fließtext, kursiv gesetzt?
 - [ ] MB-Bezug nur als kurzer Hinweis in der Einleitung, Abschnitte ohne
   Vorwissen aus anderen Fächern verständlich?
-- [ ] Mindestens 1 Rückverweis auf ein früheres Kapitel?
-- [ ] Mindestens 1 Vorwärtsverweis auf ein späteres Kapitel oder eine
-  spätere Lehrveranstaltung?
+- [ ] Rückverweis nur in der Einleitung, höchstens ein Vorwärtsverweis in
+  der Zusammenfassung, keine Verweise auf andere Kapitel in den Abschnitten?
 - [ ] Kein Gedankenstrich im Fließtext?
 - [ ] Kein Fettdruck außer bei der Ersteinführung eines Fachbegriffs?
 - [ ] Videos direkt nach dem jeweiligen Unterabschnitt eingebettet?

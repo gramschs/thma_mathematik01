@@ -118,8 +118,6 @@ Aussageform „$P$ liegt in der Platte“. An den Testpunkten: Nur für $P_2$ is
 $A$ wahr, und für $P_2$ ist auch $B$ wahr. In der Bohrung zu liegen ist also
 hinreichend dafür, in der Platte zu liegen. In der Platte zu liegen ist
 notwendig, denn ein Punkt außerhalb wie $P_5$ kann nicht in der Bohrung liegen.
-Den Begriffen „notwendig“ und „hinreichend“ begegnen wir in Kapitel 12.1
-wieder, wenn wir Kriterien für Hoch- und Tiefpunkte von Funktionen suchen.
 
 *Gilt auch die Umkehrung, also „wenn $P$ in der Platte liegt, dann liegt $P$ in
 der Bohrung“?* Nein. Der Punkt $P_1$ liegt in der Platte, aber nicht in der
@@ -130,8 +128,7 @@ ein **Gegenbeispiel**.
 :class: danger
 Aus $A \Rightarrow B$ folgt nicht $B \Rightarrow A$. Eine Implikation
 widerlegen wir mit einem einzigen Gegenbeispiel. Um sie zu beweisen, reichen
-Beispiele nie aus: Wir müssen begründen, warum sie in allen Fällen gilt. Beim
-Quadrieren von Gleichungen wird uns das in Kapitel 1.5 wieder begegnen.
+Beispiele nie aus: Wir müssen begründen, warum sie in allen Fällen gilt.
 ```
 
 Manchmal gilt eine Implikation in beide Richtungen. *Welche Punkte der Platte
@@ -281,7 +278,7 @@ beide. Jede dieser logischen Verknüpfungen hat ein Gegenstück bei den Mengen:
 Im nächsten Kapitel wenden wir die Mengensprache auf die wichtigsten Mengen der
 Mathematik an, die Zahlenbereiche. Sie liegen ineinander wie die Bohrung in der
 Platte:
-$\mathbb{N} \subseteq \mathbb{Z} \subseteq \mathbb{Q} \subseteq \mathbb{R}$.
-Eine Frage bleibt für später: *Wie entscheidet ein CAD-Programm rechnerisch, ob
-ein Punkt in der Bohrung liegt?* Die Antwort kennen wir, sobald wir in Kapitel
-2.6 Abstände zwischen Punkten berechnen können.
+
+\begin{equation*}
+\mathbb{N} \subseteq \mathbb{Z} \subseteq \mathbb{Q} \subseteq \mathbb{R}.
+\end{equation*}

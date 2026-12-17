@@ -70,7 +70,7 @@ Verhältnis bedeutet
 \quad\Leftrightarrow\quad \frac{a}{b} = \sqrt{2}.
 \end{equation*}
 
-Die Äquivalenzpfeile aus Kapitel 1.1 sagen, dass jede Umformung in beide
+Die Äquivalenzpfeile sagen, dass jede Umformung in beide
 Richtungen gilt (wir dürfen das, weil $a$ und $b$ positiv sind). Das ideale
 Seitenverhältnis ist also $\sqrt{2} = 1.41421356\ldots$ Diese Zahl lässt sich
 nicht als Bruch schreiben, ihre Nachkommastellen brechen nie ab und werden nie
@@ -84,7 +84,9 @@ abweicht.
   diesem Skript gehört die $0$ dazu.
 * Die **ganzen Zahlen** sind $\mathbb{Z} = \{\ldots, -2, -1, 0, 1, 2, \ldots\}$.
 * Die **rationalen Zahlen** sind die Brüche
-  $\mathbb{Q} = \left\{\frac{p}{q} \mid p, q \in \mathbb{Z},\ q \neq 0\right\}$.
+  \begin{equation*}
+  \mathbb{Q} = \left\{\frac{p}{q} \;\middle|\; p, q \in \mathbb{Z},\ q \neq 0\right\}.
+  \end{equation*}
 * Die **reellen Zahlen** $\mathbb{R}$ umfassen alle Punkte der Zahlengeraden.
   Reelle Zahlen, die nicht rational sind, heißen **irrational**.
 
@@ -194,14 +196,29 @@ Für $a, b > 0$ gelten die Potenzgesetze auch für rationale Exponenten.
 ```
 
 Damit wird aus $b^2 = \frac{1}{\sqrt{2}} = 2^{-1/2}$ sofort
-$b = \left(2^{-1/2}\right)^{1/2} = 2^{-1/4}$ m. Die lange Seite ist
-$2^{1/2} \cdot 2^{-1/4} = 2^{1/4}$ m. Der Taschenrechner liefert
-$2^{1/4} \approx 1.1892$, also misst A0 etwa $1189$ mm mal $841$ mm, genau
-wie in der Abbildung. Beim Halbieren wird die alte kurze Seite $2^{-1/4}$ m
-zur neuen langen Seite, und die halbe lange Seite
-$\frac{1}{2} \cdot 2^{1/4} = 2^{-3/4}$ m wird zur neuen kurzen Seite. Beide
-Seiten sind damit um den Faktor $2^{-1/2}$ geschrumpft, denn
-$2^{-1/4} = 2^{1/4} \cdot 2^{-1/2}$ und $2^{-3/4} = 2^{-1/4} \cdot 2^{-1/2}$.
+
+\begin{align*}
+\text{kurze Seite:}\quad & b = \left(2^{-1/2}\right)^{1/2} = 2^{-1/4}~\text{m},\\
+\text{lange Seite:}\quad & \sqrt{2} \cdot b = 2^{1/2} \cdot 2^{-1/4}
+= 2^{1/4}~\text{m}.
+\end{align*}
+
+Der Taschenrechner liefert $2^{1/4} \approx 1.1892$, also misst A0 etwa
+$1189$ mm mal $841$ mm, genau wie in der Abbildung. Beim Halbieren wird die
+alte kurze Seite $2^{-1/4}$ m zur neuen langen Seite, und die halbe lange
+Seite wird zur neuen kurzen Seite:
+
+\begin{equation*}
+\frac{1}{2} \cdot 2^{1/4} = 2^{-3/4}~\text{m}.
+\end{equation*}
+
+Beide Seiten sind damit um den Faktor $2^{-1/2}$ geschrumpft, denn
+
+\begin{equation*}
+2^{-1/4} = 2^{1/4} \cdot 2^{-1/2} \qquad \text{und} \qquad
+2^{-3/4} = 2^{-1/4} \cdot 2^{-1/2}.
+\end{equation*}
+
 Nach viermaligem Halbieren erhalten wir für A4
 
 \begin{align*}
@@ -213,15 +230,21 @@ Nach viermaligem Halbieren erhalten wir für A4
 
 Gerundet sind das $210$ mm und $297$ mm, die Maße aus der Norm. Zur Probe
 rechnen wir Fläche und Seitenverhältnis mit den Potenzgesetzen nach:
-$2^{-9/4} \cdot 2^{-7/4} = 2^{-16/4} = 2^{-4}$ m², und
-$\frac{2^{-7/4}}{2^{-9/4}} = 2^{2/4} = \sqrt{2}$. Beides stimmt.
+
+\begin{align*}
+\text{Fläche:}\quad & 2^{-9/4} \cdot 2^{-7/4} = 2^{-16/4}
+= 2^{-4}~\text{m}^2,\\
+\text{Seitenverhältnis:}\quad & \frac{2^{-7/4}}{2^{-9/4}} = 2^{2/4} = \sqrt{2}.
+\end{align*}
+
+Beides stimmt.
 
 ## Wie genau ist 210 mm?
 
 Ein gekauftes A4-Blatt ist nie exakt 210 mm breit, und die ideale Breite von
 $210.22$ mm lässt sich ohnehin nicht genau herstellen. Die Norm erlaubt
 deshalb eine Toleranz von $\pm 2$ mm. Zulässig ist jede Breite $x$ mit
-$208 \leq x \leq 212$. In der Mengensprache aus Kapitel 1.1 ist das die Menge
+$208 \leq x \leq 212$. In der Mengensprache ist das die Menge
 $\{x \in \mathbb{R} \mid 208 \leq x \leq 212\}$. Solche lückenlosen Abschnitte
 der Zahlengeraden kommen so oft vor, dass sie eine eigene Kurzschreibweise
 haben: $[208, 212]$.
@@ -266,9 +289,7 @@ Breite erfüllt $208 \leq 210.22 \leq 212$ und liegt darin. Spannender ist A5:
 Die Norm legt die kurze Seite mit $148$ mm fest, weil sie die Hälfte von
 $297$ mm, also $148.5$ mm, abrundet. Wegen $148 \in (0, 150]$ gilt hier
 $\pm 1.5$ mm, zulässig ist also $[146.5, 149.5]$. Die ideale Seite
-$2^{-11/4}$ m $\approx 148.65$ mm liegt ebenfalls darin. Die Angabe
-„$210 \pm 2$ mm“ lässt sich übrigens auch als $|x - 210| \leq 2$ schreiben. Wie
-Betrag und Intervall zusammenhängen, klären wir in Kapitel 1.6.
+$2^{-11/4}$ m $\approx 148.65$ mm liegt ebenfalls darin.
 
 Ungenau ist übrigens nicht nur das Papier. *Wie genau ist eigentlich der
 Taschenrechner, mit dem wir $2^{1/4}$ berechnet haben?* Er zeigt
@@ -299,5 +320,4 @@ wie genau diese Maße sein müssen.
 Für die DIN-A-Maße kamen wir mit Rechen- und Potenzgesetzen aus. *Was tun
 wir, wenn eine Summe quadriert wird oder eine Variable im Nenner steht?* Dafür
 brauchen wir binomische Formeln, Ausklammern und Bruchterme, die Werkzeuge des
-nächsten Kapitels. Und dass $x^2 = -1$ nicht einmal in $\mathbb{R}$ lösbar ist, führt uns in Kapitel
-9.1 zu einem noch größeren Zahlenbereich.
+nächsten Kapitels.
