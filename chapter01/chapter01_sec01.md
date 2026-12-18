@@ -128,7 +128,8 @@ ein **Gegenbeispiel**.
 :class: danger
 Aus $A \Rightarrow B$ folgt nicht $B \Rightarrow A$. Eine Implikation
 widerlegen wir mit einem einzigen Gegenbeispiel. Um sie zu beweisen, reichen
-Beispiele nie aus: Wir müssen begründen, warum sie in allen Fällen gilt.
+einzelne Beispiele nicht aus: Wir müssen begründen, warum sie in allen Fällen
+gilt.
 ```
 
 Manchmal gilt eine Implikation in beide Richtungen. *Welche Punkte der Platte

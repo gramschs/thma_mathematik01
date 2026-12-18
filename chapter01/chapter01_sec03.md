@@ -63,7 +63,7 @@ Produkt aus Summe und Differenz entstehen die Mischprodukte $-3x$ und $+3x$.
 Sie heben sich gegenseitig auf, und übrig bleiben nur die beiden Quadrate.
 Diese drei Muster kommen so oft vor, dass sie eigene Namen haben.
 
-```{admonition} Wie lauten die binomische Formeln?
+```{admonition} Binomische Formeln
 :class: note
 Für alle reellen Zahlen $x$ und $y$ gelten die drei **binomischen Formeln**
 

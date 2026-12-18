@@ -185,6 +185,10 @@ Regeln:
   Der Titel „Was ist ...?“ bleibt Definitionen vorbehalten. Rechenregeln
   und Merkregeln bekommen einen schlichten Titel, etwa „Rechengesetze“ oder
   „Potenzen und Potenzgesetze“.
+- Listen in Boxen: Verfahren mit fester Reihenfolge werden nummeriert (`1.`,
+  `2.`, ...), etwa die Schritte beim Lösen einer Wurzelgleichung.
+  Aufzählungen ohne Reihenfolge bekommen Punkte (`*`), etwa die drei Fälle der
+  Diskriminante.
 - Für Warnungen vor typischen Fehlern (Stolperfallen) wird `:class: danger`
   verwendet, nicht `warning`. Im MyST-Theme haben `attention`, `warning` und
   `caution` dieselbe gelbe Farbe, und Gelb ist für die Lernziele reserviert.
@@ -292,6 +296,14 @@ Regeln:
   begründet, bei Bedarf mit dem Hinweis, warum er erlaubt ist.
   Fallunterscheidungen mit `\;\text{ oder }\;` in derselben Zeile. Danach
   folgt immer die Probe.
+- Lösungswege von Ungleichungen haben dasselbe Format, aber mit
+  `\Leftrightarrow\quad &` am Zeilenanfang. Bei unendlich vielen Lösungen ist
+  eine Probe mit jeder einzelnen nicht möglich, also muss jeder Schritt
+  umkehrbar sein. Statt der Probe folgt eine Kontrolle mit einem Randpunkt und
+  je einem Wert innerhalb und außerhalb der Lösungsmenge. Dreht sich das
+  Ungleichheitszeichen um, steht das in der Begründung:
+  `&& \mid :(-2), \text{ Zeichen umdrehen wegen } -2 < 0`.
+- Die Lösungsmenge heißt `\mathbb{L}`.
 - Das Gleichheitszeichen verbindet nur Terme (Termumformung), der Pfeil nur
   Gleichungen. Im Text unterscheiden wir Termumformungen von
   Äquivalenzumformungen; Schritte, die keine Äquivalenzumformungen sind (etwa
@@ -412,6 +424,16 @@ Alle Kurven:
 
 Bei Polstellen oder anderen Singularitäten: die Domain auf separate
 `\addplot`-Aufrufe aufteilen, einen pro stetigem Ast.
+
+### Intervalle auf der Zahlengeraden
+
+Ein ausgefüllter Punkt bedeutet, dass der Randpunkt zum Intervall gehört, ein
+nicht ausgefüllter Punkt, dass er fehlt. Dafür gibt es zwei Stile:
+
+```latex
+closed/.style={circle, draw=#1, fill=#1, inner sep=2.2pt},
+open/.style={circle, draw=#1, fill=my_lightgray, thick, inner sep=2.2pt}
+```
 
 ### Legenden
 

@@ -102,11 +102,11 @@ Terme, der Pfeil verbindet Gleichungen.
 ```
 
 Der entscheidende Schritt war, aus $x^2 + 6x$ ein vollständiges Quadrat zu
-machen. Die Abbildung zeigt, wie das geht. Wir teilen $6x$ in zwei Rechtecke
-mit den Seiten $x$ und $3$ und legen sie an das Quadrat $x^2$ an. Zum großen
-Quadrat mit der Seitenlänge $x + 3$ fehlt dann nur noch die rote Ecke mit der
-Fläche $3^2 = 9$. Diese Ecke ergänzen wir und ziehen sie gleich wieder ab,
-damit sich der Wert des Terms nicht ändert.
+machen. Die Abbildung zeigt für positives $x$, wie das geht. Wir teilen $6x$ in
+zwei Rechtecke mit den Seiten $x$ und $3$ und legen sie an das Quadrat $x^2$
+an. Zum großen Quadrat mit der Seitenlänge $x + 3$ fehlt dann nur noch die rote
+Ecke mit der Fläche $3^2 = 9$. Diese Ecke ergänzen wir und ziehen sie gleich
+wieder ab, damit sich der Wert des Terms nicht ändert.
 
 ```{figure} pics/quadratische_ergaenzung.svg
 :name: fig_quadratische_ergaenzung
@@ -327,11 +327,11 @@ vorkommen.
 Kommt die Variable $x$ nur in den Potenzen $x^4$ und $x^2$ vor, lösen wir die
 Gleichung durch **Substitution** in drei Schritten.
 
-* Wir ersetzen $x^2$ durch $u$ und erhalten eine quadratische Gleichung für
-  $u$.
-* Wir lösen diese Gleichung, etwa mit der abc-Formel.
-* Für jede Lösung $u \geq 0$ liefert die Rücksubstitution $x^2 = u$ die
-  Lösungen $x = \pm \sqrt{u}$. Eine Lösung $u < 0$ liefert kein reelles $x$.
+1. Wir ersetzen $x^2$ durch $u$ und erhalten eine quadratische Gleichung für
+   $u$.
+2. Wir lösen diese Gleichung, etwa mit der abc-Formel.
+3. Für jede Lösung $u \geq 0$ liefert die Rücksubstitution $x^2 = u$ die
+   Lösungen $x = \pm \sqrt{u}$. Eine Lösung $u < 0$ liefert kein reelles $x$.
 
 Dieselbe Idee funktioniert immer, wenn in einer Gleichung ein Ausdruck einmal
 einfach und einmal quadriert vorkommt. Wir ersetzen ihn durch $u$ und lösen
@@ -357,5 +357,5 @@ zurückgeführt. Jeden Schritt haben wir
 begründet und dabei Termumformungen von Äquivalenzumformungen unterschieden.
 
 *Und was passiert, wenn $x$ unter einer Wurzel steht, wie in
-$\sqrt{x+6} = x$?* Quadrieren führt auch hier auf eine quadratische Gleichung.
+$\sqrt{2x+3} = x$?* Quadrieren führt auch hier auf eine quadratische Gleichung.
 Im nächsten Kapitel sehen wir, warum danach die Probe unverzichtbar ist.

@@ -29,9 +29,11 @@ Mikrometer und Millimeter, die sich um den Faktor $10^3$ unterscheiden.
 
 Ein Blatt DIN A4 kennen wir alle. *Aber warum ist es ausgerechnet 210 mm breit
 und 297 mm lang?* Die Antwort steckt in der Norm DIN 476 von 1922, heute
-international ISO 216. Der größte Bogen A0 hat genau 1 m² Fläche. Halbieren wir
-ihn quer zur langen Seite, entsteht A1, halbieren wir A1, entsteht A2, und so
-weiter. Ein A4-Blatt ist also ein viermal halbierter A0-Bogen.
+international ISO 216. Der größte Bogen A0 hat im Idealfall genau 1 m² Fläche.
+Halbieren wir ihn quer zur langen Seite, entsteht A1, halbieren wir A1, entsteht
+A2, und so weiter. Ein A4-Blatt ist also ein viermal halbierter A0-Bogen. Wir
+rechnen zunächst mit diesen idealen Maßen. Erst die Norm rundet sie auf ganze
+Millimeter.
 
 ```{figure} pics/din_a_aufteilung.svg
 :name: fig_din_a_aufteilung
@@ -153,7 +155,8 @@ A$n$ die Fläche $2^{-n}$ m², und zwar für jede ganze Zahl $n$.
 Für eine reelle Zahl $a$ und $n \in \mathbb{N}$ ist die **Potenz** $a^n$ das
 Produkt aus $n$ Faktoren $a$. Wir setzen $a^0 = 1$ und für $a \neq 0$ auch
 $a^{-n} = \frac{1}{a^n}$. Dabei heißt $a$ **Basis** und $n$ **Exponent**. Für
-ganzzahlige Exponenten $m$, $n$ gelten die **Potenzgesetze**
+reelle Zahlen $a, b \neq 0$ und ganzzahlige Exponenten $m$, $n$ gelten die
+**Potenzgesetze**
 
 \begin{equation*}
 a^m \cdot a^n = a^{m+n}, \qquad
@@ -171,8 +174,8 @@ dem ersten Potenzgesetz: $2^{-5} + 2^{-5} = 2^1 \cdot 2^{-5} = 2^{-4}$.
 ```{admonition} Stolperfalle: Negativer Exponent heißt nicht negative Zahl
 :class: danger
 $2^{-4}$ ist nicht $-16$, sondern $\frac{1}{16}$. Ein negativer Exponent
-bedeutet „Kehrwert“, das Ergebnis bleibt positiv. Kein Blatt hat eine negative
-Fläche.
+bedeutet „Kehrwert“. Weil die Basis $2$ positiv ist, bleibt auch das Ergebnis
+positiv. Kein Blatt hat eine negative Fläche.
 ```
 
 Nun zu den Seitenlängen von A0. Ist $b$ die kurze Seite, so ist die lange Seite
@@ -186,10 +189,11 @@ $\left(2^{1/2}\right)^2 = 2^1 = 2$. Also ist $\sqrt{2} = 2^{1/2}$.
 ```{admonition} Wurzeln als Potenzen
 :class: note
 Für $a \geq 0$ und $n \in \mathbb{N}$, $n \geq 2$, ist die **$n$-te Wurzel**
-$\sqrt[n]{a}$ die nichtnegative Zahl, deren $n$-te Potenz $a$ ergibt. Es gilt
+$\sqrt[n]{a}$ die nichtnegative Zahl, deren $n$-te Potenz $a$ ergibt. Wir
+schreiben $\sqrt[n]{a} = a^{1/n}$. Für $a > 0$ und $m \in \mathbb{Z}$ gilt
 
 \begin{equation*}
-\sqrt[n]{a} = a^{1/n} \qquad \text{und} \qquad \sqrt[n]{a^m} = a^{m/n}.
+\sqrt[n]{a^m} = a^{m/n}.
 \end{equation*}
 
 Für $a, b > 0$ gelten die Potenzgesetze auch für rationale Exponenten.
@@ -253,7 +257,10 @@ Die Toleranz hängt allerdings von der Länge ab. Für Maße bis 150 mm sind es
 $\pm 1.5$ mm, für Maße über 150 mm bis 600 mm sind es $\pm 2$ mm, darüber
 $\pm 3$ mm. *Zu welchem Bereich gehört ein Maß von genau 150 mm?* „Bis 150 mm“
 schließt die $150$ ein, „über 150 mm“ schließt sie aus. An den Grenzen kommt
-es also darauf an, ob der Randpunkt dazugehört.
+es also darauf an, ob der Randpunkt dazugehört. In der Abbildung markieren wir
+das mit Punkten. Ein ausgefüllter Punkt bedeutet, dass der Randpunkt
+dazugehört, ein nicht ausgefüllter Punkt, dass er fehlt. Bei $150$ ist der
+Punkt des blauen Bereichs ausgefüllt, der des roten nicht.
 
 ```{figure} pics/toleranzbereiche_zahlengerade.svg
 :name: fig_toleranzbereiche_zahlengerade
@@ -298,7 +305,7 @@ erscheint als $6.25 \cdot 10^{-2}$ m².
 
 ```{admonition} Was ist ... die Gleitkommadarstellung?
 :class: note
-In der **Gleitkommadarstellung** schreiben wir eine Zahl als
+In der **Gleitkommadarstellung** schreiben wir eine Zahl ungleich null als
 $m \cdot 10^e$ mit einer **Mantisse** $m$, für die $1 \leq |m| < 10$ gilt, und
 einem ganzzahligen **Exponenten** $e$.
 ```

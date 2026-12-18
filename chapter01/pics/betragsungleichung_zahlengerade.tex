@@ -1,0 +1,57 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+% |x - 1| <= 2 und |x - 1| > 2 auf der Zahlengeraden
+% Massstab: 1 Einheit entspricht 1.5 cm
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.3cm,
+    x=1.5cm,
+    closed/.style={circle, draw=#1, fill=#1, inner sep=2.2pt},
+    open/.style={circle, draw=#1, fill=my_lightgray, thick, inner sep=2.2pt}
+]
+  % Achse
+  \draw[thick, -{Latex}] (-3.6,0) -- (5.7,0) node[right] {$x$};
+  \foreach \x in {-3,...,5} {
+    \draw[thick] (\x,0.12) -- (\x,-0.12) node[below] {$\x$};
+  }
+
+  % Hilfslinien an den Randpunkten
+  \foreach \x in {-1,3} {
+    \draw[my_darkgray, densely dashed] (\x,0.12) -- (\x,1.5);
+  }
+
+  % |x - 1| <= 2: Randpunkte gehoeren dazu
+  \draw[my_darkblue, ultra thick] (-1,0.6) -- (3,0.6);
+  \node[closed=my_darkblue] at (-1,0.6) {};
+  \node[closed=my_darkblue] at (3,0.6) {};
+  \node[my_darkblue, above] at (1,0.65) {$|x - 1| \leq 2$};
+
+  % |x - 1| > 2: Randpunkte gehoeren nicht dazu
+  \draw[my_red, ultra thick, -{Latex}] (-1,1.5) -- (-3.6,1.5);
+  \draw[my_red, ultra thick, -{Latex}] (3,1.5) -- (5.6,1.5);
+  \node[open=my_red] at (-1,1.5) {};
+  \node[open=my_red] at (3,1.5) {};
+  \node[my_red, above] at (-2.3,1.55) {$|x - 1| > 2$};
+  \node[my_red, above] at (4.3,1.55) {$|x - 1| > 2$};
+\end{tikzpicture}
+\end{document}
