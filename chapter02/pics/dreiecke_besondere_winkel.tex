@@ -1,0 +1,65 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.8cm
+]
+% halbes gleichseitiges Dreieck, Seitenlaenge 1 entspricht 4 cm
+\coordinate (A) at (0,0);
+\coordinate (F) at (2,0);
+\coordinate (C) at (60:4);
+\fill[my_lightblue] (A) -- (F) -- (C) -- cycle;
+\draw[my_darkgray, thick, dashed] (F) -- (4,0) -- (C);
+\draw[my_darkgray, thick] (F) ++(180:0.6) arc[start angle=180, end angle=90, radius=0.6];
+\fill[my_darkgray] (F) ++(135:0.33) circle[radius=1.3pt];
+\draw[my_darkgray, thick] (0.8,0) arc[start angle=0, end angle=60, radius=0.8];
+\node[font=\small] at (30:0.5) {$60^\circ$};
+\draw[my_darkgray, thick] (C) ++(240:1.6) arc[start angle=240, end angle=270, radius=1.6];
+\node[font=\small] at ([shift=(256:1.27)]C) {$30^\circ$};
+\draw[my_orange, ultra thick] (A) -- (F);
+\draw[my_red, ultra thick] (F) -- (C);
+\draw[my_darkblue, ultra thick] (A) -- (C);
+\node[below] at (1,-0.05) {$\frac{1}{2}$};
+\node[right] at (2,1.55) {$\frac{\sqrt{3}}{2}$};
+\node[above left] at (60:2) {$1$};
+
+% halbes Quadrat, Diagonale 1 entspricht 4 cm
+\begin{scope}[xshift=6.6cm]
+\coordinate (A) at (0,0);
+\coordinate (F) at (2.828,0);
+\coordinate (C) at (45:4);
+\fill[my_lightblue] (A) -- (F) -- (C) -- cycle;
+\draw[my_darkgray, thick, dashed] (A) -- (0,2.828) -- (C);
+\draw[my_darkgray, thick] (F) ++(180:0.6) arc[start angle=180, end angle=90, radius=0.6];
+\fill[my_darkgray] (F) ++(135:0.33) circle[radius=1.3pt];
+\draw[my_darkgray, thick] (0.95,0) arc[start angle=0, end angle=45, radius=0.95];
+\node[font=\small] at (22:0.63) {$45^\circ$};
+\draw[my_orange, ultra thick] (A) -- (F);
+\draw[my_red, ultra thick] (F) -- (C);
+\draw[my_darkblue, ultra thick] (A) -- (C);
+\node[below] at (1.414,-0.05) {$\frac{\sqrt{2}}{2}$};
+\node[right] at (2.88,1.414) {$\frac{\sqrt{2}}{2}$};
+\node[above left] at (45:2) {$1$};
+\end{scope}
+\end{tikzpicture}
+\end{document}

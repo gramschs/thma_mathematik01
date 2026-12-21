@@ -39,7 +39,7 @@ x^2 + 6x + 8 = x^2 + 6x + 9 - 1 = (x+3)^2 - 1.
 \end{equation*}
 
 Aus der Gleichung $x^2 + 6x + 8 = 0$ wird damit $(x+3)^2 = 1$. *Welche Zahlen
-ergeben quadriert $1$?* Das sind $1$ und $-1$, also muss $x + 3$ einer dieser
+ergeben quadriert ${1}$?* Das sind ${1}$ und ${-1}$, also muss $x + 3$ einer dieser
 beiden Werte sein. Den ganzen Lösungsweg schreiben wir Zeile für Zeile auf.
 Rechts hinter dem Strich notieren wir jeweils, welche Operation uns zur
 nächsten Zeile führt:
@@ -55,7 +55,7 @@ nächsten Zeile führt:
 Der Pfeil $\Rightarrow$ bedeutet: Erfüllt eine Zahl $x$ die obere Gleichung,
 dann erfüllt sie auch die untere. Unterwegs darf also keine Lösung verloren
 gehen. Deshalb ist beim Wurzelziehen das zweite Vorzeichen so wichtig. Wer nur
-$x + 3 = \sqrt{1} = 1$ rechnet, verliert die Lösung $-4$. In der Kette stecken
+$x + 3 = \sqrt{1} = 1$ rechnet, verliert die Lösung ${-4}$. In der Kette stecken
 außerdem zwei Arten von Schritten.
 
 ```{admonition} Was ist ... eine Äquivalenzumformung?
@@ -75,9 +75,9 @@ Zwischen zwei Gleichungen steht ein Pfeil, niemals ein Gleichheitszeichen.
 ```
 
 In unserer Kette ist die quadratische Ergänzung eine Termumformung. Die
-Addition von $1$, das Wurzelziehen mit beiden Vorzeichen und die Subtraktion
-von $3$ sind Äquivalenzumformungen. Bei ihnen gilt sogar die Rückrichtung, und
-$-2$ und $-4$ sind tatsächlich Lösungen. Trotzdem machen wir immer die Probe.
+Addition von ${1}$, das Wurzelziehen mit beiden Vorzeichen und die Subtraktion
+von ${3}$ sind Äquivalenzumformungen. Bei ihnen gilt sogar die Rückrichtung, und
+${-2}$ und ${-4}$ sind tatsächlich Lösungen. Trotzdem machen wir immer die Probe.
 Sie deckt Rechenfehler auf und ist unverzichtbar, sobald ein Schritt keine
 Äquivalenzumformung ist. Wir setzen beide Werte in die ursprüngliche
 Gleichung ein:
@@ -234,7 +234,7 @@ Formel auswerten.
 ```{admonition} Stolperfalle: Negatives $b$
 :class: danger
 In $x^2 - 6x + 8 = 0$ ist $b = -6$. Dann ist $-b = 6$ und
-$b^2 = (-6)^2 = 36$, nicht $-36$. Wir erhalten
+$b^2 = (-6)^2 = 36$, nicht ${-36}$. Wir erhalten
 
 \begin{equation*}
 x_{1,2} = \frac{6 \pm \sqrt{36 - 32}}{2} = \frac{6 \pm 2}{2},
@@ -247,7 +247,7 @@ ein.
 
 ## Wann geht es ohne abc-Formel?
 
-Wir kennen jetzt die Lösungen $-2$ und $-4$ der Gleichung $x^2 + 6x + 8 = 0$.
+Wir kennen jetzt die Lösungen ${-2}$ und ${-4}$ der Gleichung $x^2 + 6x + 8 = 0$.
 *Steckt in ihnen vielleicht eine Faktorisierung des Terms?* Wir probieren das
 Produkt $(x+2) \cdot (x+4)$ aus, dessen Faktoren genau für diese beiden Werte
 null werden. Ausmultiplizieren ergibt
@@ -319,7 +319,7 @@ x = 2:\quad & 2^4 - 6 \cdot 2^2 + 8 = 16 - 24 + 8 = 0,\\
 x = \sqrt{2}:\quad & (\sqrt{2})^4 - 6 \cdot (\sqrt{2})^2 + 8 = 4 - 12 + 8 = 0.
 \end{align*}
 
-Für $-2$ und $-\sqrt{2}$ ergibt sich dasselbe, weil nur gerade Potenzen
+Für ${-2}$ und $-\sqrt{2}$ ergibt sich dasselbe, weil nur gerade Potenzen
 vorkommen.
 
 ```{admonition} Substitution

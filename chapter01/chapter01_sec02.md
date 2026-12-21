@@ -47,8 +47,8 @@ Die Formatnummern $0, 1, 2, 3, 4$ zählen, wie oft wir halbiert haben. Auch die
 Anzahl der Blätter ist eine Zählzahl: Aus einem A0-Bogen erhalten wir 2 Blätter
 A1, 4 Blätter A2 und 16 Blätter A4. DIN 476 kennt aber auch Formate, die größer
 sind als A0, nämlich 2A0 mit 2 m² und 4A0 mit 4 m². Zählen wir die
-Formatnummer rückwärts weiter, erhält 2A0 die Nummer $-1$ und 4A0 die Nummer
-$-2$. Negative Nummern stehen hier für Verdoppeln statt Halbieren.
+Formatnummer rückwärts weiter, erhält 2A0 die Nummer ${-1}$ und 4A0 die Nummer
+${-2}$. Negative Nummern stehen hier für Verdoppeln statt Halbieren.
 
 Teilen wir die Länge eines A4-Blattes durch seine Breite, erhalten wir sein
 Seitenverhältnis:
@@ -96,8 +96,8 @@ Es gilt $\mathbb{N} \subseteq \mathbb{Z} \subseteq \mathbb{Q} \subseteq
 \mathbb{R}$.
 ```
 
-Für unser Papier heißt das: Die Formatnummer $4$ von A4 liegt in $\mathbb{N}$.
-Die Nummer $-1$ von 2A0 liegt in $\mathbb{Z}$, aber nicht in $\mathbb{N}$. Das
+Für unser Papier heißt das: Die Formatnummer ${4}$ von A4 liegt in $\mathbb{N}$.
+Die Nummer ${-1}$ von 2A0 liegt in $\mathbb{Z}$, aber nicht in $\mathbb{N}$. Das
 Seitenverhältnis $\frac{99}{70}$ liegt in $\mathbb{Q}$, aber nicht in
 $\mathbb{Z}$, und $\sqrt{2}$ liegt in der Differenzmenge
 $\mathbb{R} \setminus \mathbb{Q}$. Jede Teilmengenbeziehung ist eine
@@ -146,7 +146,7 @@ Fläche, also hat A4 die Fläche
 \end{equation*}
 
 Allgemein hat A$n$ die Fläche $\frac{1}{2^n}$ m². *Und 2A0 mit der Nummer
-$-1$?* Dann müsste $\frac{1}{2^{-1}} = 2$ herauskommen. Das passt, sobald wir
+${-1}$?* Dann müsste $\frac{1}{2^{-1}} = 2$ herauskommen. Das passt, sobald wir
 negative Exponenten so erklären, dass $2^{-n} = \frac{1}{2^n}$ gilt. Dann hat
 A$n$ die Fläche $2^{-n}$ m², und zwar für jede ganze Zahl $n$.
 
@@ -173,8 +173,8 @@ dem ersten Potenzgesetz: $2^{-5} + 2^{-5} = 2^1 \cdot 2^{-5} = 2^{-4}$.
 
 ```{admonition} Stolperfalle: Negativer Exponent heißt nicht negative Zahl
 :class: danger
-$2^{-4}$ ist nicht $-16$, sondern $\frac{1}{16}$. Ein negativer Exponent
-bedeutet „Kehrwert“. Weil die Basis $2$ positiv ist, bleibt auch das Ergebnis
+${2^{-4}}$ ist nicht ${-16}$, sondern $\frac{1}{16}$. Ein negativer Exponent
+bedeutet „Kehrwert“. Weil die Basis ${2}$ positiv ist, bleibt auch das Ergebnis
 positiv. Kein Blatt hat eine negative Fläche.
 ```
 

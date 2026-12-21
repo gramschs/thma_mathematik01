@@ -1,0 +1,58 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.8cm
+]
+% Massstab: 1 cm entspricht 3 m, Winkel 70 Grad
+% drei ineinanderliegende Dreiecke, durch Ueberlagerung abgestuft
+\foreach \r in {10, 6.667, 3.333}
+    \fill[my_darkblue, fill opacity=0.13] (0,0) -- (70:\r) -- ({\r*cos(70)},0) -- cycle;
+
+% Boden und Winkel
+\draw[my_darkgray, thick] (-0.8,0) -- (4.6,0);
+\draw[my_darkgray, thick] (0:0.75) arc[start angle=0, end angle=70, radius=0.75];
+\node[font=\small] at (33:0.43) {$70^\circ$};
+
+% Hoehen mit rechten Winkeln
+\foreach \r/\h in {3.333/9.40, 6.667/18.79, 10/28.19} {
+    \coordinate (F) at ({\r*cos(70)},0);
+    \draw[my_red, ultra thick] (F) -- (70:\r);
+    \draw[my_darkgray, thick] (F) ++(180:0.3) arc[start angle=180, end angle=90, radius=0.3];
+    \fill[my_darkgray] (F) ++(135:0.16) circle[radius=0.9pt];
+    \node[rotate=90, below] at ({\r*cos(70)+0.03},{0.5*\r*sin(70)}) {$\h~\text{m}$};
+}
+
+% Leiter
+\begin{scope}[rotate=70]
+    \draw[my_darkblue, very thick] (0,0) -- (10,0) (0,0.24) -- (10,0.24);
+    \foreach \x in {0.3333,0.6667,...,10.01} \draw[my_darkblue] (\x,0) -- (\x,0.24);
+    \foreach \x/\l in {3.333/10, 6.667/20, 10/30} {
+        \draw[my_darkblue, very thick] (\x,0) -- (\x,0.4);
+        \node[left, my_darkblue] at (\x,0.4) {$\l~\text{m}$};
+    }
+\end{scope}
+\fill[my_darkblue] (0,0) circle[radius=2.5pt];
+\node[below, my_darkgray] at (0,-0.1) {Drehpunkt};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,55 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.8cm
+]
+% Massstab: 1 cm entspricht 4 m
+\coordinate (D) at (0,0);
+\coordinate (F) at (3,0);
+\coordinate (S) at (3,5.75);
+
+% Hauswand
+\fill[my_lightblue] (3,0) rectangle (5.6,6.3);
+\foreach \y in {0.5,1.6,2.7,3.8,4.9}
+    \foreach \x in {4.1,4.85}
+        \fill[my_lightgray] (\x,\y) rectangle +(0.45,0.65);
+\draw[my_darkgray, thick] (-0.8,0) -- (5.6,0);
+
+% rechter Winkel und Winkel alpha
+\draw[my_darkgray, thick] (2.4,0) arc[start angle=180, end angle=90, radius=0.6];
+\fill[my_darkgray] (F) ++(135:0.33) circle[radius=1.3pt];
+\draw[my_darkgray, thick] (0.9,0) arc[start angle=0, end angle=62.45, radius=0.9];
+\node at (31:0.6) {$\alpha$};
+
+% Dreieck
+\draw[my_orange, ultra thick] (D) -- (F);
+\draw[my_red, ultra thick] (F) -- (S);
+\draw[my_darkblue, ultra thick] (D) -- (S);
+\fill[my_darkblue] (D) circle[radius=2.5pt];
+
+\node[below] at (1.5,-0.1) {Ausladung $b$};
+\node[rotate=90, below] at (3.08,2.875) {Höhe $a$};
+\node[rotate=62.45, above] at (1.45,2.875) {Leiter $c$};
+\end{tikzpicture}
+\end{document}

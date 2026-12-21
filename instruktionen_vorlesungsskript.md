@@ -314,6 +314,11 @@ Regeln:
 - Jede abgesetzte Formel wird im anschließenden Satz erklärt: Was bedeuten
   die Symbole im Kontext des laufenden Beispiels?
 - Physikalische Einheiten erscheinen direkt in Formeln als `~\text{Einheit}`.
+- MyST setzt Inline-Formeln, die nur aus einer Zahl bestehen, in der
+  Textschrift und negative Zahlen mit Bindestrich statt Minuszeichen.
+  Geschweifte Klammern verhindern das: `${-1}$` statt `$-1$`. Wir setzen sie
+  bei negativen Zahlen, bei den übrigen reinen Zahlen im selben Absatz und bei
+  reinen Zahlen in Tabellen. siunitx funktioniert in MyST nicht.
 
 ## TikZ-Abbildungen
 
@@ -433,6 +438,17 @@ nicht ausgefüllter Punkt, dass er fehlt. Dafür gibt es zwei Stile:
 ```latex
 closed/.style={circle, draw=#1, fill=#1, inner sep=2.2pt},
 open/.style={circle, draw=#1, fill=my_lightgray, thick, inner sep=2.2pt}
+```
+
+### Rechte Winkel
+
+Ein rechter Winkel wird wie in Deutschland üblich mit einem Viertelkreisbogen
+und einem Punkt darin gekennzeichnet, nicht mit einem Quadrat. Für einen
+rechten Winkel am Punkt `(F)`, der sich nach links oben öffnet:
+
+```latex
+\draw[my_darkgray, thick] (F) ++(180:0.6) arc[start angle=180, end angle=90, radius=0.6];
+\fill[my_darkgray] (F) ++(135:0.33) circle[radius=1.3pt];
 ```
 
 ### Legenden

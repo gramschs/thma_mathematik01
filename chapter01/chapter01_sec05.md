@@ -44,12 +44,12 @@ x = 3:\quad & \sqrt{2 \cdot 3 + 3} = \sqrt{9} = 3 && \text{stimmt},\\
 x = -1:\quad & \sqrt{2 \cdot (-1) + 3} = \sqrt{1} = 1 \neq -1 && \text{stimmt nicht}.
 \end{align*}
 
-Nur $x = 3$ ist eine Lösung. *Woher kommt dann die $-1$?* Verrechnet haben wir
+Nur $x = 3$ ist eine Lösung. *Woher kommt dann die ${-1}$?* Verrechnet haben wir
 uns nicht. Der Grund liegt im ersten Schritt. Quadrieren wir die andere
 Gleichung $\sqrt{2x+3} = -x$, entsteht ebenfalls $2x + 3 = x^2$, denn
 $(-x)^2 = x^2$. Nach dem Quadrieren sehen wir also nicht mehr, welche der
 beiden Gleichungen am Anfang stand. Die quadratische Gleichung sammelt die
-Lösungen von beiden ein, und $-1$ gehört zur anderen: Es gilt
+Lösungen von beiden ein, und ${-1}$ gehört zur anderen: Es gilt
 $\sqrt{1} = 1 = -(-1)$.
 
 Die Pfeile in unserer Kette sind trotzdem richtig. Wenn $x$ die erste
@@ -66,7 +66,7 @@ quadrierte Gleichung erfüllen, aber nicht die ursprüngliche. Ein solcher Wert
 heißt **Scheinlösung**.
 ```
 
-In unserem Beispiel ist $-1$ eine Scheinlösung, und die Wurzelgleichung
+In unserem Beispiel ist ${-1}$ eine Scheinlösung, und die Wurzelgleichung
 $\sqrt{2x+3} = x$ hat genau eine Lösung, nämlich $x = 3$.
 
 Hier stand die Wurzel schon allein auf einer Seite. In der Gleichung
@@ -121,9 +121,9 @@ gebracht. Deshalb isolieren wir die Wurzel zuerst.
 ## Wie weit ist $x$ von $1$ entfernt?
 
 Wir stellen eine ganz andere Frage. *Welche Zahlen haben auf der
-Zahlengeraden von der $1$ den Abstand $2$?* Wir gehen von der $1$ aus zwei
-Schritte nach rechts und landen bei $3$. Genauso dürfen wir zwei Schritte nach
-links gehen und landen bei $-1$. Das sind genau die beiden Zahlen, die uns im
+Zahlengeraden von der ${1}$ den Abstand ${2}$?* Wir gehen von der ${1}$ aus zwei
+Schritte nach rechts und landen bei ${3}$. Genauso dürfen wir zwei Schritte nach
+links gehen und landen bei ${-1}$. Das sind genau die beiden Zahlen, die uns im
 ersten Abschnitt als Kandidaten begegnet sind. Diesmal sind beide richtig.
 
 ```{figure} pics/betrag_abstand_zahlengerade.svg
@@ -137,7 +137,7 @@ Zahlengeraden.
 
 Den Abstand können wir auch berechnen, indem wir die Differenz $x - 1$ bilden.
 Für $x = 3$ erhalten wir $3 - 1 = 2$. Für $x = -1$ erhalten wir
-$-1 - 1 = -2$. Das Minuszeichen sagt uns nur, dass $-1$ links von der $1$
+$-1 - 1 = -2$. Das Minuszeichen sagt uns nur, dass ${-1}$ links von der ${1}$
 liegt. Ein Abstand ist aber nie negativ, also müssen wir bei einer negativen
 Differenz das Vorzeichen umdrehen. Genau das leistet der Betrag.
 
@@ -183,14 +183,14 @@ $|x - 1| = -2$ hat keine Lösung, denn ein Abstand ist nie negativ.
 
 ```{admonition} Stolperfalle: Abstand wovon?
 :class: danger
-$|x + 3|$ ist der Abstand zu $-3$, nicht zu $3$. Das sehen wir, wenn wir die
+$|x + 3|$ ist der Abstand zu ${-3}$, nicht zu ${3}$. Das sehen wir, wenn wir die
 Summe als Differenz schreiben: $|x + 3| = |x - (-3)|$. Die Gleichung
-$|x + 3| = 2$ hat deshalb die Lösungen $-1$ und $-5$. Beide sind von $-3$ zwei
+$|x + 3| = 2$ hat deshalb die Lösungen ${-1}$ und ${-5}$. Beide sind von ${-3}$ zwei
 Schritte entfernt.
 ```
 
 Der Betrag hängt eng mit der Wurzel zusammen. Für $x = -2$ ist
-$\sqrt{(-2)^2} = \sqrt{4} = 2$. Wir erhalten also nicht $-2$ zurück, sondern
+$\sqrt{(-2)^2} = \sqrt{4} = 2$. Wir erhalten also nicht ${-2}$ zurück, sondern
 $|-2|$.
 
 ```{admonition} Wurzel aus einem Quadrat
@@ -205,13 +205,13 @@ Für alle reellen Zahlen $x$ gilt
 Damit können wir $|x - 1| = 2$ noch einmal anders lesen. Aus der Gleichung
 $(x-1)^2 = 4$ wird durch Wurzelziehen $\sqrt{(x-1)^2} = \sqrt{4}$, also
 $|x - 1| = 2$. Multiplizieren wir $(x-1)^2 = 4$ dagegen aus und subtrahieren
-$4$, entsteht $x^2 - 2x - 3 = 0$. Das ist dieselbe quadratische Gleichung wie
-im ersten Abschnitt. Deshalb sind uns hier dieselben Zahlen $3$ und $-1$
+${4}$, entsteht $x^2 - 2x - 3 = 0$. Das ist dieselbe quadratische Gleichung wie
+im ersten Abschnitt. Deshalb sind uns hier dieselben Zahlen ${3}$ und ${-1}$
 begegnet.
 
 ## Was tun, wenn $x$ auch außerhalb des Betrags steht?
 
-In der Gleichung $|x + 3| = 2x$ steht links der Abstand von $x$ zu $-3$.
+In der Gleichung $|x + 3| = 2x$ steht links der Abstand von $x$ zu ${-3}$.
 *Können wir die Lösungen wieder an der Zahlengeraden ablesen?* Leider nicht,
 denn wir wissen nicht, wie viele Schritte wir gehen müssen. Der geforderte
 Abstand $2x$ hängt selbst von $x$ ab.
@@ -219,7 +219,7 @@ Abstand $2x$ hängt selbst von $x$ ab.
 Wir müssen den Betrag also loswerden. Seine Definition hat zwei Zeilen, und
 welche davon gilt, hängt vom Vorzeichen des Terms $x + 3$ ab. Dieser Term
 wechselt sein Vorzeichen bei $x = -3$. Wir behandeln deshalb die Zahlen ab
-$-3$ und die Zahlen unterhalb von $-3$ getrennt.
+${-3}$ und die Zahlen unterhalb von ${-3}$ getrennt.
 
 Im ersten Fall ist $x \geq -3$. Dann ist $x + 3 \geq 0$, und wir dürfen die
 Betragsstriche einfach weglassen:
@@ -243,7 +243,7 @@ Vorzeichen des ganzen Terms um:
 \Rightarrow\quad & -1 = x.
 \end{align*}
 
-Dieser Wert passt nicht zum Fall, denn $-1$ ist nicht kleiner als $-3$. Der
+Dieser Wert passt nicht zum Fall, denn ${-1}$ ist nicht kleiner als ${-3}$. Der
 zweite Fall liefert also keine Lösung. Die Probe bestätigt beides:
 
 \begin{align*}
@@ -271,7 +271,7 @@ Betrag vorkommt. Wir lösen sie mit einer **Fallunterscheidung**.
 ```{admonition} Stolperfalle: Fallbedingung vergessen
 :class: danger
 Wer die Bedingungen $x \geq -3$ und $x < -3$ nicht aufschreibt, gibt für
-$|x + 3| = 2x$ leicht die beiden Lösungen $3$ und $-1$ an. Der Wert $-1$ ist
+$|x + 3| = 2x$ leicht die beiden Lösungen ${3}$ und ${-1}$ an. Der Wert ${-1}$ ist
 aber nur eine Scheinlösung. Wir notieren deshalb zu jedem Fall zuerst die
 Bedingung und vergleichen am Ende den gefundenen Wert mit ihr.
 ```
@@ -316,15 +316,15 @@ der Zahlengeraden abgelesen haben.
 
 ## Zusammenfassung und Ausblick
 
-Durch das ganze Kapitel haben uns die Zahlen $3$ und $-1$ begleitet. Quadrieren
+Durch das ganze Kapitel haben uns die Zahlen ${3}$ und ${-1}$ begleitet. Quadrieren
 wir die drei Gleichungen aus der Tabelle, erhalten wir jedes Mal nach dem
 Umformen $x^2 - 2x - 3 = 0$. Trotzdem haben sie nicht dieselben Lösungen.
 
 | Gleichung | Lösungen | Scheinlösung |
 | :--- | :--- | :--- |
-| $\sqrt{2x+3} = x$ | $3$ | $-1$ |
-| $\lvert x - 1 \rvert = 2$ | $3$ und $-1$ | keine |
-| $\lvert x + 3 \rvert = 2x$ | $3$ | $-1$ |
+| $\sqrt{2x+3} = x$ | ${3}$ | ${-1}$ |
+| $\lvert x - 1 \rvert = 2$ | ${3}$ und ${-1}$ | keine |
+| $\lvert x + 3 \rvert = 2x$ | ${3}$ | ${-1}$ |
 
 Bei Wurzelgleichungen entscheidet die Probe, welche Kandidaten Lösungen sind.
 Bei Betragsgleichungen hilft die Deutung als Abstand, und wenn $x$ auch

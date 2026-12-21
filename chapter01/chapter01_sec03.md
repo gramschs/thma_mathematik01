@@ -260,7 +260,7 @@ Bruch mit $x + 3$ und den zweiten mit $x - 3$:
 = \frac{x + 3 + x - 3}{x^2 - 9} = \frac{2x}{x^2 - 9}.
 \end{equation*}
 
-Im Zähler heben sich $+3$ und $-3$ auf, genau wie die Mischprodukte im ersten
+Im Zähler heben sich ${+3}$ und ${-3}$ auf, genau wie die Mischprodukte im ersten
 Abschnitt. Die Probe mit $x = 1$ ergibt
 
 \begin{align*}
@@ -277,7 +277,7 @@ unserem Bruchterm einfach $x^2$, ist das Ergebnis falsch:
 \frac{x^2 - 9}{x^2 + 6x + 9} \neq \frac{-9}{6x + 9}.
 \end{equation*}
 
-Für $x = 1$ ergibt die rechte Seite $-\frac{9}{15} = -0.6$ statt $-0.5$.
+Für $x = 1$ ergibt die rechte Seite $-\frac{9}{15} = -0.6$ statt ${-0.5}$.
 Ebenso ist $\frac{x+3}{3}$ nicht $x$, sondern $\frac{x}{3} + 1$.
 ```
 

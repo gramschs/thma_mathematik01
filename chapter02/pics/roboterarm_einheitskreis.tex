@@ -1,0 +1,68 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.8cm
+]
+% Massstab: 3 cm entsprechen 1 m
+\coordinate (O) at (0,0);
+\coordinate (P) at (60:3);
+\coordinate (Q) at (120:3);
+
+% Winkelfelder
+\fill[my_lightblue] (O) -- (0:1.35) arc[start angle=0, end angle=120, radius=1.35] -- cycle;
+
+% Achsen und Einheitskreis
+\draw[my_darkgray, thick, -{Stealth[length=3mm]}] (-3.8,0) -- (4,0) node[below] {$x$};
+\draw[my_darkgray, thick, -{Stealth[length=3mm]}] (0,-3.6) -- (0,3.9) node[left] {$y$};
+\draw[my_darkgray, thick] (O) circle[radius=3];
+\node[below right, my_darkgray] at (3,0) {$1$};
+\node[below left, my_darkgray] at (-3,0) {$-1$};
+\node[above right, my_darkgray] at (0,3) {$1$};
+\node[below right, my_darkgray] at (0,-3) {$-1$};
+
+% Winkel
+\draw[my_darkgray, thick, -{Stealth[length=2mm]}] (0:0.8) arc[start angle=0, end angle=60, radius=0.8];
+\draw[my_darkgray, thick, -{Stealth[length=2mm]}] (0:1.35) arc[start angle=0, end angle=120, radius=1.35];
+\node[font=\small] at (27:0.47) {$60^\circ$};
+\node[font=\small, fill=my_lightblue, inner sep=1pt] at (80:1.08) {$120^\circ$};
+
+% Koordinaten
+\draw[my_orange, ultra thick] (O) -- (1.5,0);
+\draw[my_orange, ultra thick] (O) -- (-1.5,0);
+\draw[my_red, ultra thick] (1.5,0) -- (P);
+\draw[my_red, ultra thick] (-1.5,0) -- (Q);
+\node[below] at (1.5,0) {$0.5$};
+\node[below] at (-1.5,0) {$-0.5$};
+\node[right] at (1.5,1.5) {$0.87$};
+\node[left] at (-1.5,1.5) {$0.87$};
+
+% Arm in zwei Stellungen
+\draw[my_darkblue, line width=2.5pt] (O) -- (P);
+\draw[my_darkblue, line width=2.5pt, dashed] (O) -- (Q);
+\fill[my_darkblue] (O) circle[radius=3.5pt] (P) circle[radius=3.5pt] (Q) circle[radius=3.5pt];
+\node[above right, my_darkblue] at (P) {Ellenbogen};
+\node[above left, my_darkblue] at (Q) {Ellenbogen};
+\node[right, my_darkblue] at (0.05,-0.75) {Schulter};
+\end{tikzpicture}
+\end{document}

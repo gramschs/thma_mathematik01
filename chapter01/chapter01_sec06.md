@@ -67,14 +67,14 @@ Minuszeichen. Wir bringen $2x$ auf die rechte Seite, damit es positiv wird:
 \Leftrightarrow\quad & -1 \leq x.
 \end{align*}
 
-Die Lösungen sind alle Zahlen ab $-1$. *Geht es nicht kürzer, wenn wir gleich
-$5$ subtrahieren und durch $-2$ teilen?* Aus $-2x \leq 2$ würde dann
-$x \leq -1$. Das widerspricht aber unserem Ergebnis. Die Zahl $0$ ist zum
-Beispiel eine Lösung, denn $5 - 2 \cdot 0 = 5 \leq 7$, aber $0$ ist nicht
-kleiner als $-1$.
+Die Lösungen sind alle Zahlen ab ${-1}$. *Geht es nicht kürzer, wenn wir gleich
+${5}$ subtrahieren und durch ${-2}$ teilen?* Aus $-2x \leq 2$ würde dann
+$x \leq -1$. Das widerspricht aber unserem Ergebnis. Die Zahl ${0}$ ist zum
+Beispiel eine Lösung, denn $5 - 2 \cdot 0 = 5 \leq 7$, aber ${0}$ ist nicht
+kleiner als ${-1}$.
 
 Was schiefgeht, sehen wir schon an zwei Zahlen. Es gilt $1 < 2$, aber
-$-1 > -2$. Multiplizieren wir mit $-1$, wird die Zahlengerade an der $0$
+$-1 > -2$. Multiplizieren wir mit ${-1}$, wird die Zahlengerade an der ${0}$
 gespiegelt. Was vorher links lag, liegt danach rechts, und deshalb dreht sich
 das Ungleichheitszeichen um.
 
@@ -107,12 +107,12 @@ x = 0:\quad & 5 - 2 \cdot 0 = 5 \leq 7 && \text{stimmt},\\
 x = -2:\quad & 5 - 2 \cdot (-2) = 9 \leq 7 && \text{stimmt nicht}.
 \end{align*}
 
-Das passt, denn $-1$ und $0$ liegen in $\mathbb{L}$, $-2$ dagegen nicht. Diese
+Das passt, denn ${-1}$ und ${0}$ liegen in $\mathbb{L}$, ${-2}$ dagegen nicht. Diese
 drei Werte ersetzen keine Begründung, aber ein falsch herum stehendes
 Ungleichheitszeichen fällt sofort auf.
 
 *Welche Zahlen erfüllen beide Ungleichungen gleichzeitig?* Sie müssen
-mindestens $-1$ und höchstens $3$ sein. Gesucht ist also die Schnittmenge
+mindestens ${-1}$ und höchstens ${3}$ sein. Gesucht ist also die Schnittmenge
 
 \begin{equation*}
 (-\infty, 3] \cap [-1, \infty) = [-1, 3].
@@ -122,13 +122,13 @@ Dieses Intervall begleitet uns durch das restliche Kapitel.
 
 ## Welche Zahlen sind höchstens $2$ von $1$ entfernt?
 
-Jetzt beantworten wir die Frage vom Anfang. Der Abstand von $x$ zur $1$ ist
+Jetzt beantworten wir die Frage vom Anfang. Der Abstand von $x$ zur ${1}$ ist
 $|x - 1|$, gesucht sind also die Lösungen der Ungleichung $|x - 1| \leq 2$. Wir
-gehen von der $1$ aus höchstens zwei Schritte nach rechts oder nach links.
-Dabei erreichen wir jede Zahl von $-1$ bis $3$ und keine andere.
+gehen von der ${1}$ aus höchstens zwei Schritte nach rechts oder nach links.
+Dabei erreichen wir jede Zahl von ${-1}$ bis ${3}$ und keine andere.
 
 Dasselbe Ergebnis erhalten wir durch Rechnen. Der Betrag einer Zahl ist
-höchstens $2$, wenn die Zahl zwischen $-2$ und $2$ liegt. Hier ist diese Zahl
+höchstens ${2}$, wenn die Zahl zwischen ${-2}$ und ${2}$ liegt. Hier ist diese Zahl
 die Differenz $x - 1$:
 
 \begin{align*}
@@ -142,9 +142,9 @@ $-2 \leq x - 1$ und $x - 1 \leq 2$. Wir dürfen beide gleichzeitig umformen,
 wenn wir jede Operation auf alle drei Teile anwenden. Die Lösungsmenge ist
 $\mathbb{L} = [-1, 3]$, also das Intervall aus dem ersten Abschnitt.
 
-*Und welche Zahlen sind weiter als $2$ von der $1$ entfernt?* Das sind alle
-übrigen. Sie liegen links von $-1$ oder rechts von $3$, und die Randpunkte
-gehören nicht dazu, denn ihr Abstand ist genau $2$. Die Lösungsmenge von
+*Und welche Zahlen sind weiter als ${2}$ von der ${1}$ entfernt?* Das sind alle
+übrigen. Sie liegen links von ${-1}$ oder rechts von ${3}$, und die Randpunkte
+gehören nicht dazu, denn ihr Abstand ist genau ${2}$. Die Lösungsmenge von
 $|x - 1| > 2$ besteht deshalb aus zwei Teilen:
 
 \begin{equation*}
@@ -202,7 +202,7 @@ x = 0:\quad & |0 + 3| = 3 < 2 && \text{stimmt nicht}.
 ```{admonition} Stolperfalle: Zwei Bereiche in einer Doppelungleichung
 :class: danger
 Die Lösungen von $|x - 1| > 2$ werden oft als $3 < x < -1$ notiert. Wörtlich
-gelesen soll $x$ dann größer als $3$ und zugleich kleiner als $-1$ sein, und
+gelesen soll $x$ dann größer als ${3}$ und zugleich kleiner als ${-1}$ sein, und
 eine solche Zahl gibt es nicht. Eine Doppelungleichung bedeutet immer „und“.
 Für zwei getrennte Bereiche brauchen wir „oder“, also $x < -1$ oder $x > 3$.
 ```
@@ -210,8 +210,8 @@ Für zwei getrennte Bereiche brauchen wir „oder“, also $x < -1$ oder $x > 3$
 ## Wo ist $x^2 - 2x - 3$ negativ?
 
 Nun kommt $x$ im Quadrat vor. Wir suchen die Lösungen der Ungleichung
-$x^2 - 2x - 3 \leq 0$. Für $x = 0$ hat der Term links den Wert $-3$, für
-$x = 4$ den Wert $5$. Irgendwo dazwischen muss er sein Vorzeichen wechseln.
+$x^2 - 2x - 3 \leq 0$. Für $x = 0$ hat der Term links den Wert ${-3}$, für
+$x = 4$ den Wert ${5}$. Irgendwo dazwischen muss er sein Vorzeichen wechseln.
 *Aber wo genau?* Wir suchen zuerst die Stellen, an denen er null ist. Die
 abc-Formel liefert
 
@@ -229,16 +229,16 @@ und Ausmultiplizieren bestätigt das Ergebnis:
 
 Das Vorzeichen eines Produkts kennen wir, sobald wir die Vorzeichen der beiden
 Faktoren kennen. Bei gleichen Vorzeichen ist es positiv, bei verschiedenen
-negativ. Der Faktor $x + 1$ ist links von $-1$ negativ und rechts davon
-positiv. Der Faktor $x - 3$ wechselt sein Vorzeichen bei $3$. Die beiden
+negativ. Der Faktor $x + 1$ ist links von ${-1}$ negativ und rechts davon
+positiv. Der Faktor $x - 3$ wechselt sein Vorzeichen bei ${3}$. Die beiden
 Nullstellen teilen die Zahlengerade also in drei Bereiche, die wir in einer
 **Vorzeichentabelle** sammeln:
 
 | | $x < -1$ | $x = -1$ | $-1 < x < 3$ | $x = 3$ | $x > 3$ |
 | :-- | :-: | :-: | :-: | :-: | :-: |
-| $x + 1$ | $-$ | $0$ | $+$ | $+$ | $+$ |
-| $x - 3$ | $-$ | $-$ | $-$ | $0$ | $+$ |
-| $(x + 1) \cdot (x - 3)$ | $+$ | $0$ | $-$ | $0$ | $+$ |
+| $x + 1$ | $-$ | ${0}$ | $+$ | $+$ | $+$ |
+| $x - 3$ | $-$ | $-$ | $-$ | ${0}$ | $+$ |
+| $(x + 1) \cdot (x - 3)$ | $+$ | ${0}$ | $-$ | ${0}$ | $+$ |
 
 In der letzten Zeile lesen wir die Antwort ab. Der Term ist zwischen den
 Nullstellen negativ und an den Nullstellen null. Die Ungleichung
@@ -278,7 +278,7 @@ Eine **quadratische Ungleichung** lösen wir in vier Schritten.
 Wir wenden die vier Schritte auf die Ungleichung $8 - 2x^2 \geq 0$ an.
 
 **Schritt 1: Ungleichung vorbereiten.** Rechts steht schon die Null. Vor $x^2$
-steht $-2$, also teilen wir durch $-2$:
+steht ${-2}$, also teilen wir durch ${-2}$:
 
 \begin{align*}
 & 8 - 2x^2 \geq 0 && \mid :(-2), \text{ Zeichen umdrehen wegen } -2 < 0\\
@@ -286,16 +286,16 @@ steht $-2$, also teilen wir durch $-2$:
 \end{align*}
 
 **Schritt 2: Nullstellen bestimmen und faktorisieren.** Die dritte binomische
-Formel liefert $x^2 - 4 = (x + 2) \cdot (x - 2)$. Die Nullstellen sind $-2$ und
-$2$.
+Formel liefert $x^2 - 4 = (x + 2) \cdot (x - 2)$. Die Nullstellen sind ${-2}$ und
+${2}$.
 
 **Schritt 3: Vorzeichentabelle aufstellen.**
 
 | | $x < -2$ | $x = -2$ | $-2 < x < 2$ | $x = 2$ | $x > 2$ |
 | :-- | :-: | :-: | :-: | :-: | :-: |
-| $x + 2$ | $-$ | $0$ | $+$ | $+$ | $+$ |
-| $x - 2$ | $-$ | $-$ | $-$ | $0$ | $+$ |
-| $(x + 2) \cdot (x - 2)$ | $+$ | $0$ | $-$ | $0$ | $+$ |
+| $x + 2$ | $-$ | ${0}$ | $+$ | $+$ | $+$ |
+| $x - 2$ | $-$ | $-$ | $-$ | ${0}$ | $+$ |
+| $(x + 2) \cdot (x - 2)$ | $+$ | ${0}$ | $-$ | ${0}$ | $+$ |
 
 **Schritt 4: Lösungsmenge ablesen.** Gesucht sind die Zahlen, für die das
 Produkt negativ oder null ist, also $\mathbb{L} = [-2, 2]$.
@@ -311,8 +311,8 @@ x = 3:\quad & 8 - 2 \cdot 3^2 = -10 \geq 0 && \text{stimmt nicht}.
 
 ```{admonition} Stolperfalle: Wurzelziehen ohne Betrag
 :class: danger
-Wer aus $x^2 \leq 4$ sofort $x \leq 2$ macht, hält auch $-3$ für eine Lösung.
-Es ist aber $(-3)^2 = 9$, und das ist größer als $4$. Beim Wurzelziehen
+Wer aus $x^2 \leq 4$ sofort $x \leq 2$ macht, hält auch ${-3}$ für eine Lösung.
+Es ist aber $(-3)^2 = 9$, und das ist größer als ${4}$. Beim Wurzelziehen
 entsteht ein Betrag: Aus $x^2 \leq 4$ wird $|x| \leq 2$, also
 $-2 \leq x \leq 2$.
 ```
