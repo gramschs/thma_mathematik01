@@ -164,8 +164,10 @@ Metern und lassen die Einheit während der Rechnung weg:
 \end{align*}
 
 Die Probe bestätigt das Ergebnis, denn $25.94^2 \approx 672.9$, und das ist bis
-auf Rundung $673$. Die Leiter muss also mindestens $25.94~\text{m}$ lang sein.
-Das liegt wie erwartet zwischen $23~\text{m}$ und $35~\text{m}$.
+auf Rundung $673$. Bei einer Mindestlänge müssen wir aufrunden, denn mit
+$25.94~\text{m}$ wäre die Leiter ein kleines Stück zu kurz. Sie muss also
+mindestens $25.95~\text{m}$ lang sein. Das liegt wie erwartet zwischen
+$23~\text{m}$ und $35~\text{m}$.
 
 Tatsächlich lassen sich solche Leitern auf etwa $30~\text{m}$ ausfahren. *Wie
 hoch kommen wir damit bei derselben Ausladung?* Jetzt kennen wir die Hypotenuse

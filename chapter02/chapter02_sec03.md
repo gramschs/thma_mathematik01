@@ -313,7 +313,7 @@ enthalten dieselbe Information, und wir können sie ineinander umrechnen:
 | :-- | :-- | :-- |
 | $r$ und $\varphi$ | $x$ und $y$ | $x = r \cdot \cos(\varphi)$, $y = r \cdot \sin(\varphi)$ |
 | $x$ und $y$ | $r$ | $r = \sqrt{x^2 + y^2}$ |
-| $x$ und $y$ | $\varphi$ | $\arctan\left(\frac{y}{x}\right)$, danach an den Quadranten anpassen |
+| $x$ und $y$ | $\varphi$ | für $x \neq 0$: $\arctan\left(\frac{y}{x}\right)$, danach an den Quadranten anpassen; für $x = 0$: aus der Skizze ablesen |
 
 Im Raum kommt eine dritte Koordinate dazu, und die Achsen bilden ein
 Rechtssystem.

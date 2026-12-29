@@ -213,8 +213,9 @@ Rechenregeln für das Skalarprodukt:
 
 Beide Zeilen stimmen bis auf den letzten Term überein. Also müssen auch die letzten
 Terme gleich sein, und es bleibt
-$\vec{u} \cdot \vec{w} = |\vec{u}| \cdot |\vec{w}| \cdot \cos(\varphi)$. Besondere
-Eigenschaften unserer beiden Wege haben wir dabei nicht benutzt.
+$\vec{u} \cdot \vec{w} = |\vec{u}| \cdot |\vec{w}| \cdot \cos(\varphi)$. Wir haben
+dabei nur benutzt, dass die beiden Wege ein Dreieck bilden. Die Formel gilt aber auch,
+wenn zwei Vektoren in dieselbe oder in entgegengesetzte Richtungen zeigen.
 
 ```{admonition} Skalarprodukt und Winkel
 :class: note
@@ -243,9 +244,9 @@ ungefähr $46^\circ$ ein. Mehrdeutig ist das Ergebnis nicht, denn der Arkuskosin
 liefert immer den Winkel zwischen $0^\circ$ und $180^\circ$, und genau diesen suchen
 wir.
 
-An der Prüfstation muss der Greifer abbiegen. Je stärker er seine Richtung ändert,
-desto mehr muss er vorher bremsen. *Wie groß ist die Richtungsänderung bei $Q$?* Er
-kommt in Richtung $\vec{u}$ an und fährt in Richtung $\vec{v}$ weiter. Dafür
+An der Prüfstation biegt der Greifer ab. *Wie groß ist die Richtungsänderung bei
+$Q$?* Er kommt in Richtung $\vec{u}$ an und fährt in Richtung $\vec{v}$ weiter. Den
+Winkel zwischen diesen beiden Richtungen nennen wir $\delta$. Um ihn zu berechnen,
 brauchen wir noch die Länge
 
 \begin{equation*}
@@ -255,8 +256,8 @@ brauchen wir noch die Länge
 Zusammen mit $\vec{u} \cdot \vec{v} = -0.04$ erhalten wir
 
 \begin{align*}
-& \cos(\varphi) = \frac{-0.04}{\sqrt{0.4} \cdot 0.6} \approx -0.1054 && \mid \arccos \text{ anwenden}\\[1ex]
-\Rightarrow\quad & \varphi \approx 96.05^\circ.
+& \cos(\delta) = \frac{-0.04}{\sqrt{0.4} \cdot 0.6} \approx -0.1054 && \mid \arccos \text{ anwenden}\\[1ex]
+\Rightarrow\quad & \delta \approx 96.05^\circ.
 \end{align*}
 
 Der Greifer ändert seine Richtung um mehr als einen rechten Winkel. Das hat schon
@@ -282,13 +283,14 @@ Richtungsänderung bei $Q$ (rot).
 (Quelle: eigene Abbildung; Lizenz [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0))
 ```
 
-Der Winkel im Inneren des Dreiecks ist bei $Q$ ein anderer. Er liegt zwischen den
-Wegen von $Q$ nach $P$ und von $Q$ nach $A$, also zwischen $-\vec{u}$ und $\vec{v}$.
+Der Winkel im Inneren des Dreiecks ist bei $Q$ ein anderer. Wir nennen ihn
+$\varphi_Q$. Er liegt zwischen den Wegen von $Q$ nach $P$ und von $Q$ nach $A$, also
+zwischen $-\vec{u}$ und $\vec{v}$.
 Das Skalarprodukt wechselt dadurch nur sein Vorzeichen:
 
 \begin{align*}
-& \cos(\varphi) = \frac{(-\vec{u}) \cdot \vec{v}}{|\vec{u}| \cdot |\vec{v}|} = \frac{0.04}{\sqrt{0.4} \cdot 0.6} \approx 0.1054 && \mid \arccos \text{ anwenden}\\[1ex]
-\Rightarrow\quad & \varphi \approx 83.95^\circ.
+& \cos(\varphi_Q) = \frac{(-\vec{u}) \cdot \vec{v}}{|\vec{u}| \cdot |\vec{v}|} = \frac{0.04}{\sqrt{0.4} \cdot 0.6} \approx 0.1054 && \mid \arccos \text{ anwenden}\\[1ex]
+\Rightarrow\quad & \varphi_Q \approx 83.95^\circ.
 \end{align*}
 
 ```{admonition} Stolperfalle: Vektoren mit verschiedenen Startpunkten
@@ -299,12 +301,12 @@ wir stattdessen $\overrightarrow{PQ}$ und $\overrightarrow{QA}$, erhalten wir
 $96.05^\circ$ statt $83.95^\circ$. Beide Winkel zusammen ergeben immer $180^\circ$.
 ```
 
-Für die Probe fehlt uns noch der Winkel bei $A$. Dort beginnen $-\vec{w}$ und
-$-\vec{v}$. Die beiden Minuszeichen heben sich im Skalarprodukt auf:
+Für die Probe fehlt uns noch der Winkel $\varphi_A$ bei $A$. Dort beginnen
+$-\vec{w}$ und $-\vec{v}$. Die beiden Minuszeichen heben sich im Skalarprodukt auf:
 
 \begin{align*}
-& \cos(\varphi) = \frac{\vec{v} \cdot \vec{w}}{|\vec{v}| \cdot |\vec{w}|} = \frac{0.32}{0.6 \cdot \sqrt{0.68}} \approx 0.6468 && \mid \arccos \text{ anwenden}\\[1ex]
-\Rightarrow\quad & \varphi \approx 49.70^\circ.
+& \cos(\varphi_A) = \frac{\vec{v} \cdot \vec{w}}{|\vec{v}| \cdot |\vec{w}|} = \frac{0.32}{0.6 \cdot \sqrt{0.68}} \approx 0.6468 && \mid \arccos \text{ anwenden}\\[1ex]
+\Rightarrow\quad & \varphi_A \approx 49.70^\circ.
 \end{align*}
 
 Die Winkelsumme im Dreieck stimmt, denn
