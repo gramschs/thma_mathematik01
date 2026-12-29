@@ -1,0 +1,56 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.8cm,
+    % Parallelogramm PQAR in wahrer Groesse, in die Zeichenebene gelegt (11 cm entsprechen 1 m)
+    x=11cm, y=11cm,
+    weg/.style={ultra thick, -{Stealth[length=3.5mm]}}
+]
+\coordinate (P) at (0,0);
+\coordinate (Q) at (0.6325,0);
+\coordinate (A) at (0.5692,0.5967);
+\coordinate (R) at (-0.0633,0.5967);
+\coordinate (F) at (0.5692,0);
+\fill[my_lightblue] (P) -- (Q) -- (A) -- (R) -- cycle;
+\fill[my_yellow] (P) -- (Q) -- (A) -- cycle;
+% Hoehe
+\draw[my_darkgray, very thick, dashed] (A) -- node[left, black, pos=0.55] {$h$} (F);
+\draw[my_darkgray, thick] (F) ++(180:0.06) arc[start angle=180, end angle=90, radius=0.06];
+\fill[my_darkgray] (F) ++(135:0.033) circle[radius=1.3pt];
+% Winkel bei P
+\draw[my_darkgray, thick] (0.13,0) arc[start angle=0, end angle=96.05, radius=0.13];
+\node at (70:0.08) {$\varphi$};
+% Wege
+\draw[my_darkgray, thick] (P) -- (A);
+\draw[weg, my_darkblue] (P) -- node[below] {$\vec{u}$} (Q);
+\draw[weg, my_red] (Q) -- node[right, xshift=2pt] {$\vec{v}$} (A);
+\draw[weg, my_red] (P) -- node[left, xshift=-2pt] {$\vec{v}$} (R);
+\draw[weg, my_darkblue] (R) -- node[above] {$\vec{u}$} (A);
+% Punkte
+\fill (P) circle[radius=2.5pt] node[below left] {$P$};
+\fill (Q) circle[radius=2.5pt] node[below right] {$Q$};
+\fill (A) circle[radius=2.5pt] node[above right] {$A$};
+\fill (R) circle[radius=2.5pt] node[above left] {$R$};
+\end{tikzpicture}
+\end{document}

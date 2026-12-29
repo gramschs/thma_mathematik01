@@ -1,0 +1,54 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.8cm,
+    % 8 cm entsprechen 1 m
+    x=8cm, y=8cm,
+    weg/.style={ultra thick, -{Stealth[length=3.5mm]}}
+]
+% Links: von oben, x nach rechts, y nach hinten
+\begin{scope}
+    \node[my_darkgray] at (1.05,1.12) {von oben};
+    \draw[weg, my_darkblue] (0.8,0.3) -- node[below right] {$\vec{u}$} (1.4,0.5);
+    \draw[weg, my_orange, line width=3.2pt] (1.2,0.9) -- (0.75,0.75);
+    \draw[my_red, very thick, dashed] (1.2,0.9) -- (0.80,0.7667);
+    \node[above left] at (0.99,0.83) {\textcolor{my_orange}{$\vec{f}$} und \textcolor{my_red}{$\vec{g}$}};
+    \fill (0.8,0.3) circle[radius=2.5pt] node[below left] {$P$};
+    \fill (1.4,0.5) circle[radius=2.5pt] node[above right] {$Q$};
+    \fill (1.2,0.9) circle[radius=2.5pt] node[above right] {$A$};
+\end{scope}
+% Rechts: von der Seite, waagrecht die Richtung von u, senkrecht die Hoehe z
+\begin{scope}[shift={(0.95,0.4)}]
+    \node[my_darkgray] at (1.17,0.72) {von der Seite};
+    \fill[my_lightblue] (0.72,-0.04) rectangle (1.62,0);
+    \draw[weg, my_darkblue] (0.8538,0) -- node[above] {$\vec{u}$} (1.4863,0);
+    \draw[weg, my_orange] (1.4230,0.4) -- node[above] {$\vec{f}$} (0.9487,0.4);
+    \draw[weg, my_red] (1.4230,0.4) -- node[below] {$\vec{g}$} (0.9487,0.3);
+    \fill (0.8538,0) circle[radius=2.5pt] node[above left] {$P$};
+    \fill (1.4863,0) circle[radius=2.5pt] node[above right] {$Q$};
+    \fill (1.4230,0.4) circle[radius=2.5pt] node[above right] {$A$};
+    \node[my_darkgray, below] at (1.17,-0.04) {Tisch};
+\end{scope}
+\end{tikzpicture}
+\end{document}
