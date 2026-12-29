@@ -1,0 +1,51 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.8cm,
+    % Parallelprojektion. Die Ebene von u und v liegt waagerecht: x in Richtung von u,
+    % y senkrecht dazu in der Ebene, z in Richtung von u x v (9 cm entsprechen 1 m)
+    x={(7.372cm,1.766cm)}, y={(-5.162cm,2.521cm)}, z={(0.000cm,8.457cm)},
+    weg/.style={ultra thick, -{Stealth[length=3.5mm]}}
+]
+% u und v in wahrer Laenge, Winkel 96.05 Grad
+\coordinate (O) at (0,0,0);
+\coordinate (U) at (0.6325,0,0);
+\coordinate (V) at (-0.0632,0.5967,0);
+\coordinate (N) at (0,0,0.5);
+% v x u liegt unter der Ebene und wird deshalb zuerst gezeichnet
+\draw[weg, my_darkgray, dashed] (O) -- (0,0,-0.5) node[right, xshift=3pt] {$\vec{v} \times \vec{u}$};
+% Ebene von u und v, durchscheinend
+\fill[my_yellow, opacity=0.7] (-0.2,-0.2,0) -- (0.8,-0.2,0) -- (0.8,0.75,0) -- (-0.2,0.75,0) -- cycle;
+% Rechte Winkel zwischen u und u x v sowie zwischen v und u x v
+\draw[my_darkgray, thick] plot[domain=0:90, samples=30, variable=\t] ({0.13*cos(\t)},0,{0.13*sin(\t)});
+\fill[my_darkgray] (0.053,0,0.053) circle[radius=1.3pt];
+\draw[my_darkgray, thick] plot[domain=0:90, samples=30, variable=\t] ({-0.13*0.1054*cos(\t)},{0.13*0.9944*cos(\t)},{0.13*sin(\t)});
+\fill[my_darkgray] (-0.0056,0.053,0.053) circle[radius=1.3pt];
+% Vektoren
+\draw[weg, my_darkblue] (O) -- (U) node[above, yshift=2pt] {$\vec{u}$ (Daumen)};
+\draw[weg, my_red] (O) -- (V) node[above, yshift=2pt] {$\vec{v}$ (Zeigefinger)};
+\draw[weg, black] (O) -- (N) node[above] {$\vec{u} \times \vec{v}$ (Mittelfinger)};
+\fill (O) circle[radius=2.5pt];
+\end{tikzpicture}
+\end{document}

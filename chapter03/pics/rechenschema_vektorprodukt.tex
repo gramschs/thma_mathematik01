@@ -1,0 +1,61 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.8cm,
+    x=1cm, y=1cm,
+    plus/.style={very thick, #1},
+    minus/.style={very thick, dashed, #1},
+    zahl/.style={fill=my_lightgray, inner sep=2.5pt, font=\large}
+]
+% Spaltenkoepfe
+\node[font=\large] at (0,1.0) {$\vec{u}$};
+\node[font=\large] at (3,1.0) {$\vec{v}$};
+\node[font=\large, anchor=west] at (4.6,1.0) {$\vec{u} \times \vec{v}$};
+% Produkte: durchgezogen wird addiert, gestrichelt wird abgezogen
+\draw[plus=my_darkblue] (0,-1.2) -- (3,-2.4);
+\draw[minus=my_darkblue] (0,-2.4) -- (3,-1.2);
+\draw[plus=my_red] (0,-2.4) -- (3,-3.6);
+\draw[minus=my_red] (0,-3.6) -- (3,-2.4);
+\draw[plus=my_orange] (0,-3.6) -- (3,-4.8);
+\draw[minus=my_orange] (0,-4.8) -- (3,-3.6);
+% Zahlen
+\foreach \y/\a/\b in {0/0.6/-0.2, -1.2/0.2/0.4, -2.4/0/0.4} {
+    \node[zahl] at (0,\y) {$\a$};
+    \node[zahl] at (3,\y) {$\b$};
+}
+\foreach \y/\a/\b in {-3.6/0.6/-0.2, -4.8/0.2/0.4} {
+    \node[zahl, text=my_darkgray] at (0,\y) {$\a$};
+    \node[zahl, text=my_darkgray] at (3,\y) {$\b$};
+}
+% Hinweis auf die wiederholten Zeilen
+\node[my_darkgray, anchor=east, align=right] at (-0.8,-4.2) {erste und zweite\\Zeile wiederholt};
+% Ergebnisse
+\node[anchor=west, my_darkblue] at (4.6,-1.8) {$0.2 \cdot 0.4 - 0 \cdot 0.4 = 0.08$};
+\node[anchor=west, my_red] at (4.6,-3.0) {$0 \cdot (-0.2) - 0.6 \cdot 0.4 = -0.24$};
+\node[anchor=west, my_orange] at (4.6,-4.2) {$0.6 \cdot 0.4 - 0.2 \cdot (-0.2) = 0.28$};
+% Legende
+\draw[plus=my_darkgray] (-0.1,-5.9) -- (0.8,-5.9) node[right] {addieren};
+\draw[minus=my_darkgray] (3.2,-5.9) -- (4.1,-5.9) node[right] {abziehen};
+\end{tikzpicture}
+\end{document}
