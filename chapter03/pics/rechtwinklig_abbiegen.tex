@@ -1,0 +1,53 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.8cm,
+    % Draufsicht (10 cm entsprechen 1 m); weil u waagerecht liegt, erscheint der
+    % rechte Winkel zwischen u und r hier unverzerrt
+    x=10cm, y=10cm,
+    achse/.style={my_darkgray, thick, -{Stealth[length=3mm]}},
+    weg/.style={ultra thick, -{Stealth[length=3.5mm]}}
+]
+% Tischplatte
+\fill[my_lightblue] (0.65,0.15) rectangle (1.6,1.2);
+% Achsenrichtungen
+\draw[achse] (0.7,0.2) -- (0.85,0.2) node[right] {$x$};
+\draw[achse] (0.7,0.2) -- (0.7,0.35) node[above] {$y$};
+\coordinate (P) at (0.8,0.3);
+\coordinate (Q) at (1.4,0.5);
+\coordinate (A) at (1.2,0.9);
+\coordinate (R) at (1.2,1.1);
+% Rechter Winkel bei Q zwischen u und r
+\draw[my_darkgray, thick] (Q) ++(108.43:0.12) arc[start angle=108.43, end angle=198.43, radius=0.12];
+\fill[my_darkgray] (Q) ++(158:0.075) circle[radius=1.3pt];
+% Wege
+\draw[weg, my_darkblue] (P) -- node[below right] {$\vec{u}$} (Q);
+\draw[weg, my_red] (Q) -- node[pos=0.65, left, xshift=-3pt] {$\vec{v}$} (A);
+\draw[weg, my_orange] (Q) -- node[pos=0.65, right, xshift=3pt, black] {$\vec{r}$} (R);
+% Punkte
+\fill (P) circle[radius=2.5pt] node[below left] {$P$};
+\fill (Q) circle[radius=2.5pt] node[right, xshift=2pt] {$Q$};
+\fill (A) circle[radius=2.5pt] node[left, xshift=-2pt] {$A$};
+\end{tikzpicture}
+\end{document}

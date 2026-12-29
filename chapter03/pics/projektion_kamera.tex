@@ -1,0 +1,54 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.8cm,
+    % Dreieck PQA in wahrer Groesse, in die Zeichenebene gelegt (11 cm entsprechen 1 m)
+    x=11cm, y=11cm,
+    weg/.style={ultra thick, -{Stealth[length=3.5mm]}}
+]
+\coordinate (P) at (0,0);
+\coordinate (Q) at (0.6325,0);
+\coordinate (L) at (0.5692,0);
+\coordinate (A) at (46.35:0.8246);
+% Schiene
+\draw[my_lightblue, line width=7pt] (-0.05,0) -- (0.72,0);
+\node[my_darkgray, right] at (0.72,0) {Schiene};
+% Rechter Winkel bei L
+\draw[my_darkgray, thick] (L) ++(180:0.075) arc[start angle=180, end angle=90, radius=0.075];
+\fill[my_darkgray] (L) ++(135:0.041) circle[radius=1.3pt];
+% Vektor u, zur besseren Lesbarkeit unter die Schiene verschoben
+\draw[my_darkgray, thin, dashed] (P) -- (0,-0.12);
+\draw[my_darkgray, thin, dashed] (Q) -- (0.6325,-0.12);
+\draw[weg, my_darkgray] (0,-0.12) -- node[below] {$\vec{u}$} (0.6325,-0.12);
+% Zerlegung
+\draw[weg, my_orange] (P) -- node[above left, black] {$\vec{w}$} (A);
+\draw[weg, my_darkblue] (P) -- node[above] {$\vec{w}_\parallel$} (L);
+\draw[weg, my_red] (L) -- node[left] {$\vec{w}_\perp$} (A);
+% Punkte
+\fill (P) circle[radius=2.5pt] node[below left, yshift=-3pt] {$P$};
+\fill (L) circle[radius=2.5pt] node[below, yshift=-3pt] {$L$};
+\fill (Q) circle[radius=2.5pt] node[below right, yshift=-3pt] {$Q$};
+\fill (A) circle[radius=2.5pt] node[above] {$A$};
+\end{tikzpicture}
+\end{document}

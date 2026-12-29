@@ -1,0 +1,57 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.8cm,
+    % Schraegbild: x nach rechts, y nach hinten, z nach oben (9 cm entsprechen 1 m)
+    x={(9cm,0cm)}, y={(1.5cm,4.5cm)}, z={(0cm,9cm)},
+    achse/.style={my_darkgray, thick, -{Stealth[length=3mm]}},
+    weg/.style={ultra thick, -{Stealth[length=3.5mm]}}
+]
+% Tischplatte
+\fill[my_lightblue] (0.55,0.1,0) -- (1.65,0.1,0) -- (1.65,1.3,0) -- (0.55,1.3,0) -- cycle;
+% Podest, 0.4 m hoch, Punkt A auf der vorderen Kante
+\filldraw[draw=my_darkgray, fill=white] (1.4,0.9,0) -- (1.4,1.2,0) -- (1.4,1.2,0.4) -- (1.4,0.9,0.4) -- cycle;
+\filldraw[draw=my_darkgray, fill=white] (1.0,0.9,0.4) -- (1.4,0.9,0.4) -- (1.4,1.2,0.4) -- (1.0,1.2,0.4) -- cycle;
+\filldraw[draw=my_darkgray, fill=white] (1.0,0.9,0) -- (1.4,0.9,0) -- (1.4,0.9,0.4) -- (1.0,0.9,0.4) -- cycle;
+\coordinate (P) at (0.8,0.3,0);
+\coordinate (Q) at (1.4,0.5,0);
+\coordinate (A) at (1.2,0.9,0.4);
+% Winkel bei P in der Ebene, die von u und w aufgespannt wird
+\draw[my_darkgray, thick] plot[domain=0:46.35, samples=30, variable=\t]
+    ({0.8+0.2*(0.9487*cos(\t)-0.2346*sin(\t))},
+     {0.3+0.2*(0.3162*cos(\t)+0.7039*sin(\t))},
+     {0.2*0.6704*sin(\t)});
+\node at ({0.8+0.135*(0.9487*cos(23)-0.2346*sin(23))},
+          {0.3+0.135*(0.3162*cos(23)+0.7039*sin(23))},
+          {0.135*0.6704*sin(23)}) {$\varphi$};
+% Wege
+\draw[weg, my_orange] (P) -- node[above left, black] {$\vec{w}$} (A);
+\draw[weg, my_darkblue] (P) -- node[below right] {$\vec{u}$} (Q);
+\draw[weg, my_red] (Q) -- node[right, xshift=2pt] {$\vec{v}$} (A);
+% Punkte
+\fill (P) circle[radius=2.5pt] node[below left] {$P$};
+\fill (Q) circle[radius=2.5pt] node[right, xshift=2pt] {$Q$};
+\fill (A) circle[radius=2.5pt] node[above] {$A$};
+\end{tikzpicture}
+\end{document}
