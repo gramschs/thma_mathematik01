@@ -1,0 +1,53 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.8cm,
+    % Schraegbild: x nach rechts, y nach hinten, z nach oben (10 cm entsprechen 1 m)
+    x={(10cm,0cm)}, y={(1.67cm,5cm)}, z={(0cm,10cm)}
+]
+\coordinate (P) at (0.8,0.3,0);
+\coordinate (H) at (1.2,0.3,0);
+\coordinate (F) at (1.2,0.9,0);
+\coordinate (A) at (1.2,0.9,0.4);
+% xy-Ebene (Tischplatte)
+\fill[my_lightblue] (0.6,0.12,0) -- (1.45,0.12,0) -- (1.45,1.1,0) -- (0.6,1.1,0) -- cycle;
+\node[my_darkgray] at (1.32,0.2,0) {$xy$-Ebene};
+% Rechte Winkel bei H (in der Ebene) und bei F (senkrecht dazu)
+\draw[my_darkgray, thick] plot[domain=0:90, samples=20, variable=\t]
+    ({1.2-0.08*cos(\t)}, {0.3+0.08*sin(\t)}, 0);
+\fill[my_darkgray] ({1.2-0.032}, {0.3+0.032}, 0) circle[radius=1.3pt];
+\draw[my_darkgray, thick] plot[domain=0:90, samples=20, variable=\t]
+    ({1.2-0.08*0.555*cos(\t)}, {0.9-0.08*0.832*cos(\t)}, {0.08*sin(\t)});
+\fill[my_darkgray] ({1.2-0.032*0.555}, {0.9-0.032*0.832}, 0.032) circle[radius=1.3pt];
+% Dreiecke
+\draw[my_orange, ultra thick] (P) -- node[below, black] {$0.4$} (H);
+\draw[my_orange, ultra thick] (H) -- node[right, black, xshift=2pt] {$0.6$} (F);
+\draw[my_orange, ultra thick] (F) -- node[right, black, xshift=2pt] {$0.4$} (A);
+\draw[my_darkblue, very thick, dashed] (P) -- node[below right, xshift=-2pt] {$c$} (F);
+\draw[my_darkblue, ultra thick, -{Stealth[length=3.5mm]}] (P) -- node[above left] {$\overrightarrow{PA}$} (A);
+% Punkte
+\fill (P) circle[radius=2.5pt] node[below left] {$P$};
+\fill (A) circle[radius=2.5pt] node[above] {$A$};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,61 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.8cm,
+    % Schraegbild: x nach rechts, y nach hinten, z nach oben (2.4 cm entsprechen 1 m)
+    schraeg/.style={x={(2.4cm,0cm)}, y={(1.25cm,0.95cm)}, z={(0cm,2.4cm)}},
+    achse/.style={my_darkgray, thick, -{Stealth[length=3mm]}}
+]
+% Linkes Bild: Rechtssystem
+\begin{scope}[schraeg]
+\fill[my_lightblue] (-0.5,-0.5,0) -- (1.7,-0.5,0) -- (1.7,1.4,0) -- (-0.5,1.4,0) -- cycle;
+\draw[achse] (0,0,0) -- (2.05,0,0) node[below] {$x$};
+\draw[achse] (0,0,0) -- (0,2,0) node[above left] {$y$};
+\draw[achse] (0,0,0) -- (0,0,1.2) node[left] {$z$};
+\draw[my_darkgray, thick, dashed] (1.2,0,0) -- (1.2,0.9,0) -- (0,0.9,0);
+\draw[my_red, ultra thick] (1.2,0.9,0) -- (1.2,0.9,0.4);
+\fill[my_darkblue] (1.2,0.9,0.4) circle[radius=3.5pt] node[above] {$(1.2 \mid 0.9 \mid 0.4)$};
+\fill[my_darkblue] (0,0,0) circle[radius=3pt] node[below left] {$O$};
+\node[below] at (1.2,0,0) {$1.2$};
+\node[left] at (0,0.9,0) {$0.9$};
+\node[right] at (1.2,0.9,0.18) {$0.4$};
+\node[my_darkblue] at (0.85,0,-1.35) {Rechtssystem};
+\end{scope}
+% Rechtes Bild: Linkssystem
+\begin{scope}[schraeg, xshift=8cm]
+\fill[my_lightblue] (-0.5,-0.5,0) -- (1.7,-0.5,0) -- (1.7,1.4,0) -- (-0.5,1.4,0) -- cycle;
+\draw[achse] (0,0,0) -- (2.05,0,0) node[below] {$x$};
+\draw[achse] (0,0,0) -- (0,2,0) node[above left] {$y$};
+\draw[achse] (0,0,0) -- (0,0,-1) node[left] {$z$};
+\draw[my_darkgray, thick, dashed] (1.2,0,0) -- (1.2,0.9,0) -- (0,0.9,0);
+\draw[my_red, ultra thick] (1.2,0.9,0) -- (1.2,0.9,0.4);
+\fill[my_darkblue] (1.2,0.9,0.4) circle[radius=3.5pt] node[above] {$(1.2 \mid 0.9 \mid -0.4)$};
+\fill[my_darkblue] (0,0,0) circle[radius=3pt] node[below left] {$O$};
+\node[below] at (1.2,0,0) {$1.2$};
+\node[left] at (0,0.9,0) {$0.9$};
+\node[right] at (1.2,0.9,0.18) {$0.4$};
+\node[my_darkblue] at (0.85,0,-1.35) {Linkssystem};
+\end{scope}
+\end{tikzpicture}
+\end{document}

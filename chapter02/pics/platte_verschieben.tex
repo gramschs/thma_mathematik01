@@ -1,0 +1,55 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.8cm
+]
+% Massstab: 1 Kaestchen (0.6 cm) entspricht 0.1 m
+\begin{scope}[scale=0.6]
+\draw[my_lightblue, thin] (0,0) grid (17,8);
+
+% Achsen
+\draw[my_darkgray, thick, -{Stealth[length=3mm]}] (0,0) -- (17.9,0) node[below] {$x$};
+\draw[my_darkgray, thick, -{Stealth[length=3mm]}] (0,0) -- (0,8.9) node[left] {$y$};
+\foreach \k/\t in {2/0.2, 4/0.4, 6/0.6, 8/0.8, 10/1.0, 12/1.2, 14/1.4, 16/1.6}
+  \draw[my_darkgray] (\k,0.12) -- (\k,-0.12) node[below, font=\small] {$\t$};
+\foreach \k/\t in {2/0.2, 4/0.4, 6/0.6, 8/0.8}
+  \draw[my_darkgray] (0.12,\k) -- (-0.12,\k) node[left, font=\small] {$\t$};
+
+% Platte vorher und nachher
+\filldraw[fill=my_lightblue, draw=my_darkgray, thick, dashed] (7,5) -- (7,1) -- (10,3) -- cycle;
+\filldraw[fill=my_lightblue, draw=my_darkgray, thick] (13,7) -- (13,3) -- (16,5) -- cycle;
+
+% Pfeile
+\foreach \x/\y in {7/5, 7/1, 10/3}
+  \draw[my_darkblue, thick, -{Stealth[length=2.5mm]}] (\x,\y) -- ++(6,2);
+\draw[my_darkblue, line width=2.5pt, -{Stealth[length=3.5mm]}] (8,3) -- (14,5);
+\node[my_darkblue, above] at (10.9,4.1) {$\vec{u}$};
+
+% Punkte
+\fill[my_darkblue] (0,0) circle[radius=0.19] node[below left, black] {$O$};
+\fill[black] (8,3) circle[radius=0.17] node[below, yshift=-1pt] {$P$};
+\fill[black] (14,5) circle[radius=0.17] node[above, yshift=2pt] {$Q$};
+\end{scope}
+\end{tikzpicture}
+\end{document}

@@ -276,7 +276,8 @@ Regeln:
   standen (etwa im Frankfurter Skript `frankfurt_uas_mathe01`) und damit
   geprüft sind. Keine Platzhalter und keine neu gesuchten Videos.
 - Gibt es kein passendes geprüftes Video, bekommt das Kapitel keines.
-- Pro Kapitel höchstens 2 Videos.
+- Mehr als zwei Videos pro Kapitel sind erlaubt, solange jedes direkt zu einem
+  Unterabschnitt passt.
 
 ---
 
@@ -309,6 +310,14 @@ Regeln:
   Äquivalenzumformungen; Schritte, die keine Äquivalenzumformungen sind (etwa
   Quadrieren), werden in der Begründung als solche benannt.
 - Vektoren: `\vec{v}`, Matrizen: `\mathbf{A}`.
+- Punkte und Vektoren: Punkte werden als Zeile angegeben,
+  `$P = (1.4 \mid 0.5 \mid 0)$`, Vektoren immer als Spalte (`pmatrix`). Beim
+  Rechnen, etwa in $Q + \vec{v}$, stehen auch die Koordinaten der Punkte als
+  Spalte. Das Ergebnis wird im Satz danach wieder als Punkt in
+  Zeilenschreibweise genannt.
+- Koordinaten von Punkten tragen den Großbuchstaben des Punktes,
+  `$P = (P_x \mid P_y \mid P_z)$`, Komponenten von Vektoren den Kleinbuchstaben
+  des Vektors, `$v_x$`, `$v_y$`, `$v_z$`.
 - Mengen: `\mathbb{R}^n`.
 - Kein `$$...$$` für abgesetzte Formeln.
 - Jede abgesetzte Formel wird im anschließenden Satz erklärt: Was bedeuten
@@ -316,9 +325,10 @@ Regeln:
 - Physikalische Einheiten erscheinen direkt in Formeln als `~\text{Einheit}`.
 - MyST setzt Inline-Formeln, die nur aus einer Zahl bestehen, in der
   Textschrift und negative Zahlen mit Bindestrich statt Minuszeichen.
-  Geschweifte Klammern verhindern das: `${-1}$` statt `$-1$`. Wir setzen sie
-  bei negativen Zahlen, bei den übrigen reinen Zahlen im selben Absatz und bei
-  reinen Zahlen in Tabellen. siunitx funktioniert in MyST nicht.
+  Geschweifte Klammern verhindern das: `${0.8}$` statt `$0.8$` und `${-1}$`
+  statt `$-1$`. Wir setzen sie bei jeder Inline-Formel, die nur aus einer Zahl
+  besteht, im Fließtext ebenso wie in Boxen und Tabellen. siunitx funktioniert
+  in MyST nicht.
 
 ## TikZ-Abbildungen
 

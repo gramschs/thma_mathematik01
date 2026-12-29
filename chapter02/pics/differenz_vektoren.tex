@@ -1,0 +1,44 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.8cm
+]
+% Massstab: 1 Kaestchen (0.8 cm) entspricht 0.1 m, P liegt bei (0.8 | 0.3)
+\begin{scope}[scale=0.8]
+\draw[my_lightblue, thin] (4,2) grid (16,8);
+
+\coordinate (P) at (8,3);
+\coordinate (Q) at (14,5);
+\coordinate (R) at (6,7);
+
+\draw[my_darkblue, ultra thick, -{Stealth[length=3.5mm]}] (Q) -- node[below right] {$-\vec{u}$} (P);
+\draw[my_red, ultra thick, -{Stealth[length=3.5mm]}] (P) -- node[left, xshift=-2pt] {$\vec{v}$} (R);
+\draw[my_orange, line width=2.5pt, -{Stealth[length=4mm]}] (Q) -- node[above right, black] {$\vec{v}-\vec{u}$} (R);
+
+\fill (P) circle[radius=0.12] node[below, yshift=-2pt] {$P$};
+\fill (Q) circle[radius=0.12] node[right, xshift=2pt] {$Q$};
+\fill (R) circle[radius=0.12] node[left, xshift=-2pt] {$R$};
+\end{scope}
+\end{tikzpicture}
+\end{document}

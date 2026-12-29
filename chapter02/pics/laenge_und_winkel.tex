@@ -1,0 +1,61 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.8cm,
+    richtung/.style={my_darkgray, thick, dashed, -{Stealth[length=2.5mm]}},
+    pfeil/.style={ultra thick, -{Stealth[length=3.5mm]}}
+]
+% Massstab: 8 cm entsprechen 1 m
+% Linkes Bild: 0.6 m in Richtung 210 Grad
+\begin{scope}
+\coordinate (Q) at (0,0);
+\coordinate (S) at (210:4.8);
+\coordinate (H) at (-4.157,0);
+\draw[richtung] (Q) -- (2,0) node[below] {$x$-Richtung};
+\draw[my_orange, pfeil] (Q) -- node[above, black, pos=0.62] {$-0.52 \cdot \vec{e}_x$} (H);
+\draw[my_orange, pfeil] (H) -- node[left, black] {$-0.3 \cdot \vec{e}_y$} (S);
+\draw[my_darkblue, pfeil] (Q) -- node[below right] {$\vec{w}$} (S);
+\draw[my_darkgray, thick, -{Stealth[length=2.5mm]}] (0:1.1) arc[start angle=0, end angle=210, radius=1.1];
+\node at (60:1.55) {$210^\circ$};
+\fill (Q) circle[radius=2.5pt] node[below right] {$Q$};
+\fill (S) circle[radius=2.5pt] node[below] {$S$};
+\end{scope}
+% Rechtes Bild: 0.5 m mit 30 Grad zur y-Achse
+\begin{scope}[xshift=5.2cm, yshift=-2.4cm]
+\coordinate (O) at (0,0);
+\coordinate (T) at (60:4);
+\coordinate (F) at (2,0);
+\draw[richtung] (O) -- (3.4,0) node[below] {$x$-Richtung};
+\draw[richtung] (O) -- (0,4) node[above] {$y$-Richtung};
+\draw[my_orange, pfeil] (O) -- node[below, black] {$0.25 \cdot \vec{e}_x$} (F);
+\draw[my_orange, pfeil] (F) -- node[right, black] {$0.43 \cdot \vec{e}_y$} (T);
+\draw[my_darkblue, pfeil] (O) -- node[above left, pos=0.72] {$\vec{a}$} (T);
+\draw[my_red, thick] (90:1.7) arc[start angle=90, end angle=60, radius=1.7];
+\node[my_red] at (75:1.32) {$30^\circ$};
+\draw[my_darkgray, thick, -{Stealth[length=2.5mm]}] (0:0.9) arc[start angle=0, end angle=60, radius=0.9];
+\node at (28:1.27) {$60^\circ$};
+\fill (O) circle[radius=2.5pt];
+\end{scope}
+\end{tikzpicture}
+\end{document}
