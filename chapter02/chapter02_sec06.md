@@ -115,13 +115,6 @@ die Prüfstation fährt der Greifer ungefähr $0.63 + 0.6 = 1.23$ Meter, direkt 
 es nur ${0.82}$ Meter. Gleich lang sind beide Wege nur, wenn $\vec{u}$ und $\vec{v}$
 in dieselbe Richtung zeigen oder einer von ihnen der Nullvektor ist.
 
-```{admonition} Stolperfalle: Beträge einfach addieren
-:class: danger
-Aus $\overrightarrow{PA} = \vec{u} + \vec{v}$ folgt nicht, dass wir auch die Längen
-addieren dürfen. Wir addieren zuerst die Vektoren und berechnen danach den Betrag
-der Summe.
-```
-
 ```{dropdown} Video "Betrag / euklidische Norm" von Mathematische Methoden
 <iframe width="560" height="315" src="https://www.youtube.com/embed/zFKvZpzzO7M"
 title="YouTube video player" frameborder="0" allow="accelerometer; autoplay;

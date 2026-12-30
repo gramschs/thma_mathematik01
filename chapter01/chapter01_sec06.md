@@ -199,14 +199,6 @@ x = -1:\quad & |-1 + 3| = 2 < 2 && \text{stimmt nicht},\\
 x = 0:\quad & |0 + 3| = 3 < 2 && \text{stimmt nicht}.
 \end{align*}
 
-```{admonition} Stolperfalle: Zwei Bereiche in einer Doppelungleichung
-:class: danger
-Die Lösungen von $|x - 1| > 2$ werden oft als $3 < x < -1$ notiert. Wörtlich
-gelesen soll $x$ dann größer als ${3}$ und zugleich kleiner als ${-1}$ sein, und
-eine solche Zahl gibt es nicht. Eine Doppelungleichung bedeutet immer „und“.
-Für zwei getrennte Bereiche brauchen wir „oder“, also $x < -1$ oder $x > 3$.
-```
-
 ## Wo ist $x^2 - 2x - 3$ negativ?
 
 Nun kommt $x$ im Quadrat vor. Wir suchen die Lösungen der Ungleichung

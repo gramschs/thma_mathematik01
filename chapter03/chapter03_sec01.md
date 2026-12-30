@@ -99,19 +99,6 @@ $\vec{u} \cdot \vec{v} = -0.04$ berechnet. Für die dritte Kombination erhalten 
 Auch $\vec{v}$ und $\vec{w}$ passen also eher zusammen. Sie führen beide nach hinten
 und nach oben.
 
-```{admonition} Stolperfalle: Ein Malpunkt, drei Bedeutungen
-:class: danger
-Was der Malpunkt bedeutet, hängt davon ab, was links und rechts von ihm steht.
-
-* Zahl mal Zahl ergibt eine Zahl: $3 \cdot 2 = 6$.
-* Zahl mal Vektor ergibt einen Vektor: $3 \cdot \vec{u}$ ist dreimal so lang wie
-  $\vec{u}$.
-* Vektor mal Vektor ergibt eine Zahl: $\vec{u} \cdot \vec{w} = 0.36$.
-
-Ein häufiger Fehler ist, beim Skalarprodukt die drei Produkte untereinander in eine
-Spalte zu schreiben. Sie müssen noch addiert werden.
-```
-
 ```{dropdown} Video "Skalarprodukt berechnen" von Einfach Mathe!
 <iframe width="560" height="315" src="https://www.youtube.com/embed/EpOG1alQUz0"
 title="YouTube video player" frameborder="0" allow="accelerometer; autoplay;
@@ -177,15 +164,6 @@ ausmultiplizieren:
 
 Das Ergebnis sieht aus wie die zweite binomische Formel. Wir brauchen es gleich für
 den Winkel.
-
-```{admonition} Stolperfalle: Klammern versetzen
-:class: danger
-Ein Assoziativgesetz gibt es für das Skalarprodukt nicht. In
-$(\vec{u} \cdot \vec{w}) \cdot \vec{v}$ steht in der Klammer eine Zahl, und das
-Ergebnis ist $0.36 \cdot \vec{v}$. In $\vec{u} \cdot (\vec{w} \cdot \vec{v})$ ist es
-dagegen $0.32 \cdot \vec{u}$. Die beiden Vektoren haben nicht einmal dieselbe
-Richtung.
-```
 
 ```{dropdown} Video "Zusammenhang Skalarprodukt und Länge Vektor" von Mathehoch13
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Zjc7aI8cp4o"

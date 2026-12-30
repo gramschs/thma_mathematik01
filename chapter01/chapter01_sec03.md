@@ -89,13 +89,6 @@ helfen sie sogar beim Kopfrechnen. Mit $x = 100$ wird aus der ersten Gleichung
 $103^2 = 10000 + 600 + 9 = 10609$ und aus der zweiten
 $103 \cdot 97 = 10000 - 9 = 9991$.
 
-```{admonition} Stolperfalle: Quadrat einer Summe
-:class: danger
-$(x+y)^2$ ist nicht $x^2 + y^2$, und $(x-y)^2$ ist nicht $x^2 - y^2$. Der
-gemischte Term $\pm 2xy$ gehört immer dazu. Für $x = 5$ und $y = 3$ ist
-$(5-3)^2 = 4$, aber $5^2 - 3^2 = 16$.
-```
-
 ## Wie wird aus einer Summe ein Produkt?
 
 Bisher haben wir Produkte in Summen verwandelt. Oft brauchen wir den
@@ -152,19 +145,6 @@ zuerst die $2$ aus und erkennen dann die dritte binomische Formel:
 Für $x = 1$ ergibt sich links $2 - 18 = -16$ und rechts
 $2 \cdot 4 \cdot (-2) = -16$. Als Faustregel gilt deshalb: erst ausklammern,
 dann nach binomischen Mustern suchen.
-
-```{admonition} Stolperfalle: Minus ausklammern
-:class: danger
-Klammern wir ein Minuszeichen aus, drehen sich alle Vorzeichen in der Klammer
-um. Es gilt
-
-\begin{equation*}
--x^2 + 3x = -x \cdot (x - 3)
-\end{equation*}
-
-und nicht $-x \cdot (x + 3)$. Die Probe mit $x = 1$ zeigt es: $-1 + 3 = 2$ und
-$-1 \cdot (1 - 3) = 2$, aber $-1 \cdot (1 + 3) = -4$.
-```
 
 ## Wie rechnen wir mit Brüchen, in denen $x$ steht?
 

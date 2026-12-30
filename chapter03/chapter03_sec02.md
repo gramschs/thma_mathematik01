@@ -98,13 +98,6 @@ Auch die Höhe können wir frei wählen. Weil $\vec{u}$ flach auf dem Tisch lieg
 die dritte Komponente von $\vec{r}$ mit null multipliziert. Im
 Raum gibt es also viele verschiedene Richtungen, die auf $\vec{u}$ senkrecht stehen.
 
-```{admonition} Stolperfalle: Das Skalarprodukt ist null, die Vektoren sind es nicht
-:class: danger
-Ist das Produkt zweier Zahlen null, dann muss mindestens eine der beiden Zahlen null
-sein. Für das Skalarprodukt gilt das nicht. Es ist $\vec{u} \cdot \vec{r} = 0$,
-obwohl weder $\vec{u}$ noch $\vec{r}$ der Nullvektor ist.
-```
-
 ## Wie weit fährt die Kamera mit?
 
 Eine Kamera soll den Greifer filmen. Sie bewegt sich auf einer Schiene, die von $P$
@@ -294,16 +287,12 @@ Probe. Die Quadrate der drei Werte müssen zusammen ${1}$ ergeben:
 = \frac{1}{9} + \frac{4}{9} + \frac{4}{9} = 1.
 \end{equation*}
 
-```{admonition} Stolperfalle: Winkel zur Achse oder Winkel zum Tisch?
-:class: danger
-Der Richtungswinkel $\gamma$ wird von der $z$-Achse aus gemessen, nicht vom Tisch
-aus. Der Weg zur Ablage steigt gegenüber dem Tisch also nicht um $48.19^\circ$ an,
-sondern um
+Der Richtungswinkel $\gamma$ wird von der $z$-Achse aus gemessen, nicht vom Tisch aus.
+Gegenüber dem Tisch hat der Weg zur Ablage also den Winkel
 
 \begin{equation*}
 90^\circ - 48.19^\circ = 41.81^\circ.
 \end{equation*}
-```
 
 Damit ist auch unsere Frage beantwortet. Mit ungefähr $42^\circ$ geht es zur Ablage
 fast so steil hinauf wie auf der Diagonalen eines Quadrats.

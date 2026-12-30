@@ -181,13 +181,9 @@ eine solche Gleichung hat. Die Gleichung $|x - 1| = 0$ hat nur die Lösung
 $x = 1$, denn nur die $1$ selbst hat von der $1$ den Abstand $0$. Die Gleichung
 $|x - 1| = -2$ hat keine Lösung, denn ein Abstand ist nie negativ.
 
-```{admonition} Stolperfalle: Abstand wovon?
-:class: danger
-$|x + 3|$ ist der Abstand zu ${-3}$, nicht zu ${3}$. Das sehen wir, wenn wir die
-Summe als Differenz schreiben: $|x + 3| = |x - (-3)|$. Die Gleichung
-$|x + 3| = 2$ hat deshalb die Lösungen ${-1}$ und ${-5}$. Beide sind von ${-3}$ zwei
-Schritte entfernt.
-```
+Steht im Betrag eine Summe wie in $|x + 3|$, schreiben wir sie zuerst als
+Differenz, $|x + 3| = |x - (-3)|$. Das ist der Abstand zu ${-3}$, nicht zu
+${3}$. Die Gleichung $|x + 3| = 2$ hat deshalb die Lösungen ${-1}$ und ${-5}$.
 
 Der Betrag hängt eng mit der Wurzel zusammen. Für $x = -2$ ist
 $\sqrt{(-2)^2} = \sqrt{4} = 2$. Wir erhalten also nicht ${-2}$ zurück, sondern
@@ -266,14 +262,6 @@ Betrag vorkommt. Wir lösen sie mit einer **Fallunterscheidung**.
 3. Wir lösen beide Gleichungen und prüfen, ob der gefundene Wert zur Bedingung
    seines Falls passt.
 4. Wir machen die Probe in der ursprünglichen Gleichung.
-```
-
-```{admonition} Stolperfalle: Fallbedingung vergessen
-:class: danger
-Wer die Bedingungen $x \geq -3$ und $x < -3$ nicht aufschreibt, gibt für
-$|x + 3| = 2x$ leicht die beiden Lösungen ${3}$ und ${-1}$ an. Der Wert ${-1}$ ist
-aber nur eine Scheinlösung. Wir notieren deshalb zu jedem Fall zuerst die
-Bedingung und vergleichen am Ende den gefundenen Wert mit ihr.
 ```
 
 Wir wenden die vier Schritte auf die Gleichung $|x - 1| = 2$ an, deren Lösungen

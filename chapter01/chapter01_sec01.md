@@ -124,13 +124,8 @@ der Bohrung“?* Nein. Der Punkt $P_1$ liegt in der Platte, aber nicht in der
 Bohrung. Ein einziger solcher Punkt widerlegt die Umkehrung, wir nennen ihn
 ein **Gegenbeispiel**.
 
-```{admonition} Stolperfalle: Die Umkehrung gilt nicht automatisch
-:class: danger
-Aus $A \Rightarrow B$ folgt nicht $B \Rightarrow A$. Eine Implikation
-widerlegen wir mit einem einzigen Gegenbeispiel. Um sie zu beweisen, reichen
-einzelne Beispiele nicht aus: Wir müssen begründen, warum sie in allen Fällen
-gilt.
-```
+Um eine Implikation zu beweisen, reichen einzelne Beispiele dagegen nicht aus.
+Wir müssen begründen, warum sie in allen Fällen gilt.
 
 Manchmal gilt eine Implikation in beide Richtungen. *Welche Punkte der Platte
 fehlen am Ende im Werkstück?* Wir vermuten: genau die Punkte der Bohrung. Als

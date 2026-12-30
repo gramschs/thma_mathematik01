@@ -195,6 +195,9 @@ Regeln:
   So gilt durchgehend: Lernziele gelb (`attention`), Definitionen und
   Merkregeln blau (`note`), Stolperfallen rot (`danger`). Grün (`tip`) ist
   für Übungen reserviert.
+- Stolperfallen stehen nur bei wirklich häufigen Fehlern, höchstens eine pro
+  Kapitel, und nie als Wiederholung des Textes davor. Ein Kapitel ohne
+  Stolperfalle ist völlig in Ordnung. Sie sind kurz (1 bis 3 Sätze).
 - Vertiefungskapitel tragen „(Vertiefung)" im Titel und direkt unter dem
   Titel einen grauen Hinweis mit der eigenen Klasse `advanced` (definiert in
   `my_styling.css`):

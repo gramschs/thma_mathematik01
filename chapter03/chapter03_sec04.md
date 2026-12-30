@@ -251,12 +251,6 @@ $-0.45 : 0.6 = -0.75$. Die Probe geht in allen drei Zeilen auf:
 Der Faktor ist negativ, $\vec{u}$ und $\vec{f}$ sind also antiparallel. Die Kamera fährt auf
 der Schiene zurück in Richtung $P$.
 
-```{admonition} Stolperfalle: Welches Produkt muss null sein?
-:class: danger
-Für zwei Vektoren, die beide nicht der Nullvektor sind, gilt: Ist das Skalarprodukt null,
-stehen sie senkrecht aufeinander. Ist das Vektorprodukt der Nullvektor, sind sie parallel.
-```
-
 ## Zusammenfassung und Ausblick
 
 Mit dem Vektorprodukt berechnen wir Flächen im Raum, ohne einen Winkel oder eine Höhe zu

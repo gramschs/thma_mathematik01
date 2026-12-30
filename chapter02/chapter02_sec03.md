@@ -293,16 +293,6 @@ $360^\circ$. Auch die Proben gehen auf:
 
 Damit findet der Roboter alle vier Werkstücke.
 
-```{admonition} Stolperfalle: Winkel ohne Skizze
-:class: danger
-Wer den angezeigten Winkel ungeprüft übernimmt, landet bei jedem Punkt mit
-negativer $x$-Koordinate genau auf der gegenüberliegenden Seite. Der Radius
-stimmt trotzdem, deshalb fällt der Fehler beim Abstand nicht auf. Eine kleine
-Skizze oder die Probe mit $x = r \cdot \cos(\varphi)$ und
-$y = r \cdot \sin(\varphi)$ deckt ihn auf, denn dann haben beide Koordinaten das
-falsche Vorzeichen.
-```
-
 ## Zusammenfassung und Ausblick
 
 Kartesische Koordinaten beschreiben einen Punkt durch Strecken entlang der

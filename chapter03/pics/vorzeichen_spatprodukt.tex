@@ -1,0 +1,52 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.8cm,
+    % Schraegbild wie in spat_schutzraum.tex (8 cm entsprechen 1 m)
+    x={(8cm,0cm)}, y={(4.8cm,2.4cm)}, z={(0cm,8cm)},
+    weg/.style={ultra thick, -{Stealth[length=3.5mm]}}
+]
+\newcommand{\ebene}{\fill[my_yellow, opacity=0.7] (0,0,0) -- (0.6325,0,0) -- (0.5692,0.5967,0) -- (-0.0633,0.5967,0) -- cycle;}
+% Links: u, v, t bilden ein Rechtssystem
+\begin{scope}
+    \ebene
+    \draw[weg, my_darkblue] (0,0,0) -- (0.6325,0,0) node[below] {$\vec{u}$};
+    \draw[weg, my_red] (0,0,0) -- (-0.0633,0.5967,0) node[above right] {$\vec{v}$};
+    \draw[weg, black] (0,0,0) -- (0.1897,0.2212,0.3392) node[above right, black] {$\vec{t}$};
+    \draw[weg, my_darkgray, dashed] (0,0,0) -- (0,0,0.42) node[above] {$\vec{u} \times \vec{v}$};
+    \fill (0,0,0) circle[radius=2.5pt];
+\end{scope}
+\node[align=center] at (2.8cm,-4.9cm) {$\vec{u}$, $\vec{v}$, $\vec{t}$ bilden ein Rechtssystem\\[1ex]$(\vec{u} \times \vec{v}) \cdot \vec{t} > 0$};
+% Rechts: v, u, t bilden ein Linkssystem
+\begin{scope}[shift={(9.2cm,0cm)}]
+    \draw[weg, my_darkgray, dashed] (0,0,0) -- (0,0,-0.42) node[below] {$\vec{v} \times \vec{u}$};
+    \ebene
+    \draw[weg, my_darkblue] (0,0,0) -- (0.6325,0,0) node[below] {$\vec{u}$};
+    \draw[weg, my_red] (0,0,0) -- (-0.0633,0.5967,0) node[above right] {$\vec{v}$};
+    \draw[weg, black] (0,0,0) -- (0.1897,0.2212,0.3392) node[above right, black] {$\vec{t}$};
+    \fill (0,0,0) circle[radius=2.5pt];
+\end{scope}
+\node[align=center] at (12.0cm,-4.9cm) {$\vec{v}$, $\vec{u}$, $\vec{t}$ bilden ein Linkssystem\\[1ex]$(\vec{v} \times \vec{u}) \cdot \vec{t} < 0$};
+\end{tikzpicture}
+\end{document}

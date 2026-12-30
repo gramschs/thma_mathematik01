@@ -86,17 +86,10 @@ Q + \vec{v}
 
 Das sind die Koordinaten der Ablage $A = (1.2 \mid 0.9 \mid 0.4)$.
 
-```{admonition} Stolperfalle: Nicht jede Spalte ist ein Vektor
-:class: danger
-Beim Rechnen schreiben wir Punkte und Vektoren als Spalten. Es sieht dann so aus,
-als würden wir zwei Vektoren addieren. Trotzdem beschreibt die erste Spalte in
-$Q + \vec{v}$ eine Stelle und die zweite eine Verschiebung. Das Ergebnis ist wieder
-ein Punkt.
-
-Was eine Spalte bedeutet, verrät uns der Name. Große Buchstaben wie $Q$ stehen für
-Punkte, Buchstaben mit Pfeil wie $\vec{v}$ für Vektoren. Geben wir einen Punkt nur
-an, ohne mit ihm zu rechnen, bleiben wir bei $Q = (1.4 \mid 0.5 \mid 0)$.
-```
+Beim Rechnen sehen Punkte und Vektoren gleich aus. Was eine Spalte bedeutet, verrät
+uns der Name. Große Buchstaben wie $Q$ stehen für Punkte, Buchstaben mit Pfeil wie
+$\vec{v}$ für Vektoren. Geben wir einen Punkt nur an, ohne mit ihm zu rechnen, bleiben
+wir bei $Q = (1.4 \mid 0.5 \mid 0)$.
 
 Stellen wir uns nun vor, dass der Greifer immer nur entlang einer Achse fahren
 kann. Dann setzt er $\vec{v}$ aus drei einzelnen Bewegungen zusammen, erst nach
@@ -357,15 +350,6 @@ $\varphi = 90^\circ - 30^\circ = 60^\circ$ und
 
 Die Skizze bestätigt das. Der Pfeil liegt näher an der $y$-Richtung, deshalb muss
 die zweite Komponente größer sein als die erste.
-
-```{admonition} Stolperfalle: Kosinus gehört nicht immer zur x-Komponente
-:class: danger
-Die Formel gilt nur, wenn $\varphi$ von der positiven $x$-Richtung aus gemessen
-wird. Wer bei $\vec{a}$ den Winkel $30^\circ$ einsetzt, vertauscht die beiden
-Komponenten. Die Länge stimmt trotzdem, deshalb fällt der Fehler dort nicht auf.
-Wir zeichnen immer zuerst eine Skizze und bestimmen daran den Winkel zur
-$x$-Richtung.
-```
 
 ## Zusammenfassung und Ausblick
 

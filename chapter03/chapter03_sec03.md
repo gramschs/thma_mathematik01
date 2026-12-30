@@ -166,13 +166,10 @@ Vektoren den Faktor ${0.2}$ heraus und rechnen mit ganzen Zahlen:
 = 0.04 \cdot \begin{pmatrix} 2 \\ -6 \\ 7 \end{pmatrix}.
 \end{equation*}
 
-```{admonition} Stolperfalle: Klammern versetzen
-:class: danger
 Ein Assoziativgesetz gibt es für das Vektorprodukt nicht. Zum Beispiel ist
 $(\vec{u} \times \vec{u}) \times \vec{v} = \vec{0}$, aber
 $\vec{u} \times (\vec{u} \times \vec{v})$ ist nicht der Nullvektor. Bei mehreren
 Vektorprodukten müssen wir also immer Klammern setzen.
-```
 
 ## Wohin zeigt das Vektorprodukt, und wie lang ist es?
 
