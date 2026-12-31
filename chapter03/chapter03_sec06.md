@@ -75,16 +75,18 @@ ${0.5}$ und ${1}$. Der direkte Weg $\vec{w} = \vec{u} + \vec{v}$ ist ebenfalls e
 beide Faktoren ${1}$.
 
 Sind die Faktoren bekannt, müssen wir nur einsetzen. Interessanter ist die umgekehrte Frage.
-*Finden wir Faktoren $r$ und $s$, mit denen $\vec{t}$ herauskommt?* Dafür müsste gelten:
+*Finden wir Faktoren $r$ und $s$, mit denen $\vec{t}$ herauskommt?* Unser
+Ansatz lautet:
 
 \begin{equation*}
 r \cdot \begin{pmatrix} 0.6 \\ 0.2 \\ 0 \end{pmatrix} +
 s \cdot \begin{pmatrix} -0.2 \\ 0.4 \\ 0.4 \end{pmatrix}
-= \begin{pmatrix} 0.2 \\ 0 \\ 0.4 \end{pmatrix}.
+\overset{!}{=} \begin{pmatrix} 0.2 \\ 0 \\ 0.4 \end{pmatrix}.
 \end{equation*}
 
-Die Gleichung muss in jeder der drei Zeilen stimmen. Die dritte Zeile ist am einfachsten, denn
-dort kommt $r$ nicht vor:
+Das Ausrufezeichen über dem Gleichheitszeichen bedeutet „soll gleich sein“. Wir fordern die
+Gleichheit und wissen noch nicht, ob es passende Faktoren gibt. Die Gleichung muss in jeder der
+drei Zeilen stimmen. Die dritte Zeile ist am einfachsten, denn dort kommt $r$ nicht vor:
 
 \begin{align*}
 & 0.4 \cdot s = 0.4 && \mid :0.4\\
@@ -215,10 +217,10 @@ behandeln $k$ dabei wie eine Zahl:
 \end{align*}
 
 Zur Kontrolle setzen wir $k = 0.2$ ein und erhalten $0.016 + 0.112 = 0.128$, genau wie vorher.
-Linear abhängig sind die Vektoren, wenn das Spatprodukt null ist:
+Linear abhängig sind die Vektoren, wenn das Spatprodukt null ist. Das fordern wir:
 
 \begin{align*}
-& 0.08 \cdot k + 0.112 = 0 && \mid -0.112\\
+& 0.08 \cdot k + 0.112 \overset{!}{=} 0 && \mid -0.112\\
 \Rightarrow\quad & 0.08 \cdot k = -0.112 && \mid :0.08\\
 \Rightarrow\quad & k = -1.4
 \end{align*}

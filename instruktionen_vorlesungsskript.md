@@ -312,6 +312,9 @@ Regeln:
   Gleichungen. Im Text unterscheiden wir Termumformungen von
   Äquivalenzumformungen; Schritte, die keine Äquivalenzumformungen sind (etwa
   Quadrieren), werden in der Begründung als solche benannt.
+- Stellen wir eine Forderung als Ansatz auf, steht ein Ausrufezeichen über dem
+  Gleichheitszeichen: `\overset{!}{=}`. Das gilt nur für den Ansatz selbst, nicht
+  für die folgenden Umformungen und nicht für berechnete Ergebnisse.
 - Vektoren: `\vec{v}`, Matrizen: `\mathbf{A}`.
 - Punkte und Vektoren: Punkte werden als Zeile angegeben,
   `$P = (1.4 \mid 0.5 \mid 0)$`, Vektoren immer als Spalte (`pmatrix`). Beim
