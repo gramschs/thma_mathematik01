@@ -46,7 +46,7 @@ Die Abbildung zeigt, woher der gemischte Term kommt. Ein Quadrat mit der
 Seitenlänge $x + y$ hat die Fläche $(x+y)^2$. Teilen wir jede Seite in die
 Abschnitte $x$ und $y$, zerfällt es in zwei Quadrate mit den Flächen $x^2$ und
 $y^2$ und zwei Rechtecke mit je der Fläche $xy$. Wer nur $x^2 + y^2$ rechnet,
-vergisst die beiden gelben Rechtecke.
+vergisst die beiden dunkelblauen Rechtecke.
 
 ```{figure} pics/binomische_formel_quadrat.svg
 :name: fig_binomische_formel_quadrat

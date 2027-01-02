@@ -1,0 +1,37 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.8cm,
+    scale=2
+]
+% Blick entlang der Ebene (Richtung u+v): waagerecht (-2,5,-4)/(3*sqrt(5)), senkrecht (1,2,2)/3
+\draw[my_darkblue, very thick] (-2.3,0) -- (3.7,0) node[right] {$E$};
+\draw[my_darkgray, dashed, thick, -{Stealth[length=3mm]}] (2.683,0) -- (2.123,0.627);
+\fill (-1.342,0) circle[radius=1.4pt] node[below, yshift=-2pt] {$R$};
+\fill (0,0) circle[radius=1.4pt] node[below, yshift=-2pt] {$P$};
+\fill (1.342,0) circle[radius=1.4pt] node[below, yshift=-2pt] {$Q$};
+\fill (2.683,0) circle[radius=1.4pt] node[below, yshift=-2pt] {$C$};
+\fill[my_red] (2.087,0.667) circle[radius=1.4pt] node[above] {$D$};
+\end{tikzpicture}
+\end{document}

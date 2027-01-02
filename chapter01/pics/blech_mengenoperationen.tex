@@ -33,30 +33,30 @@
 ]
   % oben links: Schnittmenge
   \begin{scope}[scale=0.6]
-    \fill[my_yellow] (5,1) rectangle (6,3);
+    \fill[my_lightblue] (5,1) rectangle (6,3);
     \umrisse
     \node at (4.25,-0.9) {$R \cap L$ (Schneiden)};
   \end{scope}
 
   % oben rechts: Vereinigungsmenge
   \begin{scope}[shift={(6.5,0)}, scale=0.6]
-    \fill[my_yellow] (0,0) rectangle (6,4);
-    \fill[my_yellow] (5,1) rectangle (8.5,3);
+    \fill[my_lightblue] (0,0) rectangle (6,4);
+    \fill[my_lightblue] (5,1) rectangle (8.5,3);
     \umrisse
     \node at (4.25,-0.9) {$R \cup L$ (Vereinigen)};
   \end{scope}
 
   % unten links: Differenzmenge
   \begin{scope}[shift={(0,-4.2)}, scale=0.6]
-    \fill[my_yellow, even odd rule] (0,0) rectangle (6,4) (2.2,2) circle (1.1);
+    \fill[my_lightblue, even odd rule] (0,0) rectangle (6,4) (2.2,2) circle (1.1);
     \umrisse
     \node at (4.25,-0.9) {$R \setminus K$ (Subtrahieren)};
   \end{scope}
 
   % unten rechts: fertiges Werkstueck
   \begin{scope}[shift={(6.5,-4.2)}, scale=0.6]
-    \fill[my_yellow] (0,0) rectangle (6,4);
-    \fill[my_yellow] (5,1) rectangle (8.5,3);
+    \fill[my_lightblue] (0,0) rectangle (6,4);
+    \fill[my_lightblue] (5,1) rectangle (8.5,3);
     \fill[my_lightgray] (2.2,2) circle (1.1);
     \umrisse
     \node at (4.25,-0.9) {$W = (R \cup L) \setminus K$};

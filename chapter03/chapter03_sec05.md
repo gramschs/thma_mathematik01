@@ -44,7 +44,7 @@ Einen solchen Körper nennen wir **Spat**.
 :name: fig_spat_schutzraum
 :width: 90%
 
-Darstellung des Schutzraums mit der Höhe $h$, so gedreht, dass die Grundfläche $PQAR$ (gelb)
+Darstellung des Schutzraums mit der Höhe $h$, so gedreht, dass die Grundfläche $PQAR$
 waagerecht liegt.
 (Quelle: eigene Abbildung; Lizenz [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0))
 ```

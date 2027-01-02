@@ -28,10 +28,10 @@
     inner frame sep=0.8cm,
     dim/.style={my_darkgray, {Latex[length=2mm]}-{Latex[length=2mm]}}
 ]
-  % Vorhandene Teilflaechen: Quadrat hellblau, Rechtecke gelb
+  % Vorhandene Teilflaechen: Quadrat hellblau, Rechtecke dunkelblau
   \fill[my_lightblue] (0,1.8) rectangle (4,5.8);
-  \fill[my_yellow] (4,1.8) rectangle (5.8,5.8);
-  \fill[my_yellow] (0,0) rectangle (4,1.8);
+  \fill[my_darkblue] (4,1.8) rectangle (5.8,5.8);
+  \fill[my_darkblue] (0,0) rectangle (4,1.8);
 
   % Umrisse der vorhandenen Flaechen
   \draw[my_darkblue, ultra thick] (0,0) -- (4,0) -- (4,1.8) -- (5.8,1.8)
@@ -44,8 +44,8 @@
 
   % Flaechenbeschriftungen
   \node[my_darkblue] at (2,3.8) {\Large $x^2$};
-  \node[my_darkblue] at (4.9,3.8) {\Large $3x$};
-  \node[my_darkblue] at (2,0.9) {\Large $3x$};
+  \node[white] at (4.9,3.8) {\Large $3x$};
+  \node[white] at (2,0.9) {\Large $3x$};
   \node[my_red] at (4.9,0.9) {\Large $9$};
 
   % Masslinien oben

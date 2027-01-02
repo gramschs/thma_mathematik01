@@ -1,0 +1,55 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.8cm,
+    scale=1.5,
+    % Schraegbild wie in spat_schutzraum.tex, Grundflaeche KLM liegt waagerecht:
+    % x in Richtung von L nach K, y senkrecht dazu in der Grundflaeche, z in Richtung der Spitze O
+    x={(1cm,0cm)}, y={(0.6cm,0.3cm)}, z={(0cm,1cm)}
+]
+\coordinate (L) at (0,0,0);
+\coordinate (K) at (4.243,0,0);
+\coordinate (M) at (2.121,6.364,0);
+\coordinate (F) at (2.121,0.707,0);
+\coordinate (O) at (2.121,0.707,2);
+% Grundflaeche und verdeckte Kante
+\fill[my_darkblue, opacity=0.35] (K) -- (L) -- (M) -- cycle;
+\draw[my_darkgray, thick, dashed] (L) -- (M);
+% Hoehe mit rechtem Winkel zur Grundflaeche
+\draw[my_red, ultra thick] (O) -- node[left] {$h$} (F);
+\draw[my_darkgray, thick] plot[domain=0:90, samples=30, variable=\a]
+    ({2.121+0.4*cos(\a)},0.707,{0.4*sin(\a)});
+\fill[my_darkgray] (2.285,0.707,0.164) circle[radius=1.1pt];
+\fill (F) circle[radius=1.5pt];
+% Sichtbare Seitenflaechen, durchscheinend
+\fill[my_lightblue, opacity=0.3] (L) -- (K) -- (O) -- cycle;
+\fill[my_lightblue, opacity=0.6] (K) -- (M) -- (O) -- cycle;
+\draw[my_darkblue, very thick] (L) -- (K) -- (M) -- (O) -- cycle (O) -- (K);
+% Punkte
+\fill (K) circle[radius=2pt] node[below right] {$K$};
+\fill (L) circle[radius=2pt] node[below left] {$L$};
+\fill (M) circle[radius=2pt] node[right, xshift=2pt] {$M$};
+\fill (O) circle[radius=2pt] node[above] {$O$};
+\end{tikzpicture}
+\end{document}

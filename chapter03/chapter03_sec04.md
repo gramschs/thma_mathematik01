@@ -47,7 +47,7 @@ $\vec{v}$ dieses Parallelogramm **aufspannen**.
 :width: 90%
 
 Darstellung des Parallelogramms, das $\vec{u}$ und $\vec{v}$ aufspannen, mit der Höhe $h$
-und dem Dreieck $PQA$ (gelb).
+und dem Dreieck $PQA$ (hellblau).
 (Quelle: eigene Abbildung; Lizenz [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0))
 ```
 

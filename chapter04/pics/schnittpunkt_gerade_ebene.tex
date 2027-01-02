@@ -1,0 +1,51 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.8cm,
+    % Orthogonale Projektion, Blick 20.5 Grad ueber der Ebene E:
+    % x = Richtung (4,-1,-1)/sqrt(18) in E, y = Richtung (0,1,-1)/sqrt(2) in E (nach hinten),
+    % z = Richtung von n; Ursprung = Lotfusspunkt von T
+    x={(1.4cm,0cm)}, y={(0cm,0.49cm)}, z={(0cm,1.311cm)},
+    pfeil/.style={ultra thick, -{Stealth[length=3.5mm]}},
+    punkt/.style={font=\small, inner sep=1.5pt}
+]
+% Ebene E
+\fill[my_lightblue] (-2.2,-2.6,0) -- (5.4,-2.6,0) -- (6.4,2.6,0) -- (-1.2,2.6,0) -- cycle;
+\node[my_darkblue] at (-0.9,1.8,0) {$E$};
+% Gerade unterhalb der Ebene, durch E hindurch gezeichnet
+\draw[my_red, thick, dashed] (4.243,0,0) -- (5.374,0,-0.8);
+% Gerade g_1 oberhalb der Ebene
+\draw[my_red, very thick] (-1.131,0,3.8) node[left] {$g_1$} -- (4.243,0,0);
+\draw[my_darkblue, pfeil] (0,0,3) -- node[punkt, above right] {$\vec{w}$} (1.414,0,2);
+% Punkte
+\fill (0,0,3) circle[radius=2.5pt] node[above right] {$T$};
+\fill[my_darkgray] (2.828,0,1) circle[radius=1.8pt];
+\fill (4.243,0,0) circle[radius=2.5pt] node[above right] {$S$};
+% Parameterwerte
+\node[punkt, my_darkgray, below left] at (0,0,3) {$s = 0$};
+\node[punkt, my_darkgray, below left] at (1.414,0,2) {$s = 1$};
+\node[punkt, my_darkgray, below left] at (2.828,0,1) {$s = 2$};
+\node[punkt, my_darkgray, below left] at (4.243,0,0) {$s = 3$};
+\end{tikzpicture}
+\end{document}

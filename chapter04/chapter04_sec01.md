@@ -244,7 +244,8 @@ verrät, dass $B$ über der Geraden schwebt.
 So prüfen wir, ob ein Punkt $A$ auf der Geraden $g: X = P + s \cdot \vec{u}$ liegt:
 
 1. Wir setzen $A$ für $X$ ein und fordern $A \overset{!}{=} P + s \cdot \vec{u}$.
-2. Wir lösen jede Zeile einzeln nach $s$ auf.
+2. Wir lösen jede Zeile einzeln nach $s$ auf. Kommt $s$ in einer Zeile nicht vor, prüfen wir nur, ob
+   sie stimmt.
 3. Gibt es einen Wert für $s$, der alle Zeilen erfüllt, liegt $A$ auf $g$. Sonst liegt $A$ nicht
    auf $g$.
 ```

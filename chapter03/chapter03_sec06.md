@@ -52,7 +52,7 @@ $\vec{v}$ kommt der Greifer zu anderen Punkten.
 :width: 100%
 
 Darstellung der Punkte, die der Greifer von $P$ aus mit $r \cdot \vec{u} + s \cdot \vec{v}$
-erreicht, mit Blick senkrecht auf das Parallelogramm $PQAR$ (gelb).
+erreicht, mit Blick senkrecht auf das Parallelogramm $PQAR$ (hellblau).
 (Quelle: eigene Abbildung; Lizenz [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0))
 ```
 
@@ -129,7 +129,7 @@ aus der Ebene heraus.
 :width: 100%
 
 Darstellung der Vektoren $\vec{u}$ und $\vec{v}$ mit $\vec{w}$ (links) und mit $\vec{t}$
-(rechts), so gedreht, dass das Parallelogramm (gelb) waagerecht liegt.
+(rechts), so gedreht, dass das Parallelogramm (hellblau) waagerecht liegt.
 (Quelle: eigene Abbildung; Lizenz [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0))
 ```
 

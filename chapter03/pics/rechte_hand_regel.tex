@@ -36,7 +36,7 @@
 % v x u liegt unter der Ebene und wird deshalb zuerst gezeichnet
 \draw[weg, my_darkgray, dashed] (O) -- (0,0,-0.5) node[right, xshift=3pt] {$\vec{v} \times \vec{u}$};
 % Ebene von u und v, durchscheinend
-\fill[my_yellow, opacity=0.7] (-0.2,-0.2,0) -- (0.8,-0.2,0) -- (0.8,0.75,0) -- (-0.2,0.75,0) -- cycle;
+\fill[my_lightblue, opacity=0.85] (-0.2,-0.2,0) -- (0.8,-0.2,0) -- (0.8,0.75,0) -- (-0.2,0.75,0) -- cycle;
 % Rechte Winkel zwischen u und u x v sowie zwischen v und u x v
 \draw[my_darkgray, thick] plot[domain=0:90, samples=30, variable=\t] ({0.13*cos(\t)},0,{0.13*sin(\t)});
 \fill[my_darkgray] (0.053,0,0.053) circle[radius=1.3pt];

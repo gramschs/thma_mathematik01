@@ -391,6 +391,12 @@ Teilmenge verwendet wird:
 Keine ad-hoc-Farbnamen wie `lightblue`, `myblue` oder `highlight`
 einführen. Alle Farben kommen ausnahmslos aus dieser Palette.
 
+**Rangfolge der Farben:** `my_lightblue` und `my_darkblue` sind die Hauptfarben.
+Reichen sie nicht aus, kommt zuerst `my_red` dazu, dann `my_orange` und erst als
+fünfte Farbe `my_yellow`. Einzelne Flächen und Ebenen sind hellblau. Soll sich
+eine Fläche von einer hellblauen abheben, wird sie dunkelblau gefüllt (mit
+weißer Beschriftung) oder durchscheinend dunkelblau (`opacity=0.35`).
+
 **Zweifarbige Abbildungen (Standardfall):** `my_darkblue` für das primäre
 Element (Konturlinie, Hauptkurve, dominante Region) und `my_lightblue` für
 das sekundäre Element (Füllung, Hintergrundregion, zweite Kurve).
@@ -398,7 +404,8 @@ das sekundäre Element (Füllung, Hintergrundregion, zweite Kurve).
 **Dreifarbige Funktionsgraphen:** `my_darkblue` für die erste Kurve,
 `my_red` für die zweite, `my_orange` für die dritte. `my_yellow` nicht für
 Kurvenlinien verwenden (zu wenig Kontrast auf hellgrauem Hintergrund).
-`my_yellow` ist für hervorgehobene Füllregionen reserviert.
+`my_yellow` kommt nur für Füllregionen infrage, wenn die vier anderen Farben
+schon vergeben sind.
 
 **Text und Annotationen:** `my_darkgray` für sekundäre Labels. `my_darkblue`
 für Labels, die mathematische Objekte bezeichnen. Standard-TikZ-Schwarz ist

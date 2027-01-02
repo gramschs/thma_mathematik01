@@ -1,0 +1,65 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.6cm,
+    scale=0.62,
+    pfeil/.style={ultra thick, -{Stealth[length=3mm]}},
+    titel/.style={anchor=north, align=center}
+]
+% Blick entlang der Ebene (Richtung (0,1,-1)): waagerecht (4,-1,-1)/sqrt(18), senkrecht (1,2,2)/3
+% Ursprung = Lotfusspunkt von T; P = (-2.121,0), S = (4.243,0), w = (1.414,-1), u = (2.121,0), n = (0,3)
+% Fall 1: Schnittpunkt
+\begin{scope}
+\draw[my_darkblue, very thick] (-2.6,0) node[below right] {$E$} -- (5.4,0);
+\draw[my_red, very thick] (-1.131,3.8) node[left] {$g_1$} -- (5.374,-0.8);
+\draw[black, pfeil] (0,3) -- node[right, pos=0.7] {$\vec{n}$} (0,6);
+\draw[black, pfeil] (0,3) -- node[above right, inner sep=1pt] {$\vec{w}$} (1.414,2);
+\fill (0,3) circle[radius=3.2pt] node[below left] {$T$};
+\fill (4.243,0) circle[radius=3.2pt] node[above right] {$S$};
+\node[titel] at (1.4,-1.2) {$g_1$ schneidet $E$};
+\end{scope}
+% Fall 2: parallel
+\begin{scope}[xshift=9.6cm]
+\draw[my_darkblue, very thick] (-2.6,0) node[below right] {$E$} -- (5.4,0);
+\draw[my_red, very thick] (-2.6,3) -- (5.4,3) node[above left] {$g_2$};
+\draw[black, pfeil] (0,3) -- node[right, pos=0.7] {$\vec{n}$} (0,6);
+\draw[thick] (0.8,3) arc[start angle=0, end angle=90, radius=0.8];
+\fill (0.32,3.32) circle[radius=1.6pt];
+\draw[black, pfeil] (0,3) -- node[below] {$\vec{u}$} (2.121,3);
+\fill (0,3) circle[radius=3.2pt] node[below left] {$T$};
+\node[titel] at (1.4,-1.2) {$g_2$ ist parallel zu $E$};
+\end{scope}
+% Fall 3: Gerade liegt in der Ebene
+\begin{scope}[xshift=19.2cm]
+\draw[my_darkblue, line width=2.4pt] (-2.6,0) -- (5.4,0) node[below left] {$E$};
+\draw[my_red, line width=2.4pt, dash pattern=on 7pt off 7pt] (-2.6,0) -- (5.4,0) node[above left] {$g_3$};
+\draw[black, pfeil] (-2.121,0) -- node[right, pos=0.7] {$\vec{n}$} (-2.121,3);
+\draw[thick] (-1.321,0) arc[start angle=0, end angle=90, radius=0.8];
+\fill (-1.801,0.32) circle[radius=1.6pt];
+\draw[black, pfeil] (-2.121,0) -- node[below, yshift=-1pt] {$\vec{u}$} (0,0);
+\fill (-2.121,0) circle[radius=3.2pt] node[below, yshift=-1pt] {$P$};
+\node[titel] at (1.4,-1.2) {$g_3$ liegt in $E$};
+\end{scope}
+\end{tikzpicture}
+\end{document}

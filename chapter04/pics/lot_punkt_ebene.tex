@@ -1,0 +1,44 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.8cm,
+    % Projektion wie in schnittpunkt_gerade_ebene.tex; Ursprung = Lotfusspunkt Q
+    x={(1.4cm,0cm)}, y={(0cm,0.49cm)}, z={(0cm,1.311cm)}
+]
+% Ebene E
+\fill[my_lightblue] (-2.2,-2.6,0) -- (5.4,-2.6,0) -- (6.4,2.6,0) -- (-1.2,2.6,0) -- cycle;
+\node[my_darkblue] at (-0.9,1.8,0) {$E$};
+% Dreieck TQS
+\draw[my_darkgray, thick, dashed] (0,0,0) -- (4.243,0,0);
+\draw[my_darkblue, ultra thick] (0,0,3) -- node[above right] {$|\overrightarrow{TS}| \approx 5.2$} (4.243,0,0);
+\draw[my_red, ultra thick] (0,0,3) -- node[left] {$|\overrightarrow{TQ}| = 3$} (0,0,0);
+% Rechter Winkel bei Q
+\draw[my_darkgray, thick] plot[domain=0:90, samples=30, variable=\a] ({0.55*cos(\a)},0,{0.55*sin(\a)});
+\fill[my_darkgray] (0.22,0,0.22) circle[radius=1.3pt];
+% Punkte
+\fill (0,0,3) circle[radius=2.5pt] node[above right] {$T$};
+\fill (0,0,0) circle[radius=2.5pt] node[below left] {$Q$};
+\fill (4.243,0,0) circle[radius=2.5pt] node[below right] {$S$};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,52 @@
+\documentclass[11pt]{standalone}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[no-math]{fontspec}
+\usepackage{unicode-math}
+\usepackage{libertinus}
+\usepackage{pgf,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\definecolor{my_darkgray}{HTML}{484949}
+\definecolor{my_lightgray}{HTML}{F3F4F4}
+\definecolor{my_darkblue}{HTML}{005A94}
+\definecolor{my_lightblue}{HTML}{CCDEE9}
+\definecolor{my_yellow}{HTML}{FFEC7F}
+\definecolor{my_red}{HTML}{E60000}
+\definecolor{my_orange}{HTML}{E87846}
+
+\begin{document}
+\begin{tikzpicture}[
+    show background rectangle,
+    background rectangle/.style={fill=my_lightgray, rounded corners=8pt},
+    inner frame sep=0.8cm,
+    scale=1.4,
+    pfeil/.style={ultra thick, -{Stealth[length=3.5mm]}}
+]
+% Blick entlang der Ebene: waagerecht (2,1,-2)/3, senkrecht (1,2,2)/3, Ursprung = P
+% Q = (3,0), T = (3,3), e_n = (0,1)
+\draw[my_darkblue, very thick] (-1,0) -- (4.2,0) node[right] {$E$};
+% Richtung des Normalenvektors
+\draw[my_darkgray, thin] (0,0) -- (0,3.7);
+% Projektion
+\draw[my_darkgray, thick, dashed] (3,3) -- (0,3);
+\draw[my_darkgray, thick] (0.4,3) arc[start angle=0, end angle=-90, radius=0.4];
+\fill[my_darkgray] (0.16,2.84) circle[radius=1.2pt];
+\draw[my_red, ultra thick] (-0.09,0) -- node[left, xshift=-2pt] {$\vec{e}_n \cdot \overrightarrow{PT} = 3$} (-0.09,3);
+\draw[my_red, thick] (-0.19,3) -- (0.01,3) (-0.19,0) -- (0.01,0);
+% Lot
+\draw[my_red, thick, dashed] (3,3) -- node[right] {$d(T, E)$} (3,0);
+\draw[my_darkgray, thick] (2.6,0) arc[start angle=180, end angle=90, radius=0.4];
+\fill[my_darkgray] (2.84,0.16) circle[radius=1.2pt];
+% Vektoren
+\draw[my_darkblue, pfeil] (0,0) -- node[below right] {$\overrightarrow{PT}$} (3,3);
+\draw[black, pfeil] (0,0) -- node[right, pos=0.85] {$\vec{e}_n$} (0,1);
+% Punkte
+\fill (0,0) circle[radius=1.8pt] node[below] {$P$};
+\fill (3,0) circle[radius=1.8pt] node[below] {$Q$};
+\fill (3,3) circle[radius=1.8pt] node[above right] {$T$};
+\end{tikzpicture}
+\end{document}
